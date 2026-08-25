@@ -1,30 +1,43 @@
 body {
     margin: 0;
     padding: 0;
+    overflow-x: hidden;
 }
 
+/* Global Scrollbar */
 ::-webkit-scrollbar {
     width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-    background: #0f172a;
+    background: #f8fafc;
 }
 
 ::-webkit-scrollbar-thumb {
-    background: #334155;
+    background: #cbd5e1;
     border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-    background: #475569;
+    background: #94a3b8;
 }
 
-.section {
-    min-height: 100vh;
-    padding-top: 7rem;
-    padding-bottom: 5rem;
-    position: relative;
+/* Bento Card Scrollbar (Thinner, more subtle) */
+.bento-scroll::-webkit-scrollbar {
+    width: 4px;
+}
+
+.bento-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.bento-scroll::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+}
+
+.bento-scroll::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.2);
 }
 
 .nav-link.active {
@@ -49,15 +62,15 @@ body {
 }
 
 .delay-200 {
-    transition-delay: 100ms;
-}
-
-.delay-300 {
     transition-delay: 200ms;
 }
 
-.delay-400 {
+.delay-300 {
     transition-delay: 300ms;
+}
+
+.delay-400 {
+    transition-delay: 400ms;
 }
 
 .animation-delay-2000 {
@@ -75,6 +88,7 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
+/* Hide timeline line on small screens since it's going inside a card now */
 @media (min-width: 768px) {
     #experience .timeline-container::before {
         content: '';
