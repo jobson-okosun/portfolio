@@ -2,24 +2,21 @@ tailwind.config = {
     theme: {
         extend: {
             fontFamily: {
-                sans: ['Inter', 'sans-serif'],
-                display: ['Outfit', 'sans-serif'],
+                sans: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+                display: ['Poppins', 'ui-sans-serif', 'system-ui', 'sans-serif'],
             },
             colors: {
-                brand: {
-                    bg: '#ffffff',
-                    card: '#ffffff',
-                    dark: '#18191b',
-                    blue: '#3b82f6',
-                    lightBlue: '#eef2ff',
-                    orange: '#f97316',
-                    gray: '#696969',
-                    lightGray: '#f3f4f6'
-                }
+                canvas: 'var(--canvas)',
+                ink: 'var(--ink)',
+                'ink-80': 'var(--ink-80)',
+                'ink-70': 'var(--ink-70)',
+                'ink-60': 'var(--ink-60)',
+                'ink-40': 'var(--ink-40)',
+                highlight: 'var(--highlight)',
+                primary: 'var(--primary)',
+                'primary-hover': 'var(--primary-hover)',
+                menu: 'var(--menu)',
             },
-            borderRadius: {
-                'bento': '2.5rem',
-            }
-        }
-    }
-}
+        },
+    },
+};

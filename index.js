@@ -1,137 +1,208 @@
 window.addEventListener('DOMContentLoaded', () => {
-    emailjs.init({ publicKey: "4hMw_SMqumBtuFaAG" });
+    const EMAIL_ADDRESS = 'jobsonokosun@gmail.com';
+    const EMAILJS_PUBLIC_KEY = '4hMw_SMqumBtuFaAG';
+    const EMAILJS_SERVICE_ID = 'service_7jp8jke';
+    const EMAILJS_TEMPLATE_ID = 'template_vh4vf5v';
 
-    const form = document.getElementById('contact-form');
-    const btn = form?.querySelector('button[type="button"]');
+    const showToast = (text, variant = 'success') => {
+        if (typeof Toastify === 'undefined') return;
+        const background =
+            variant === 'error'
+                ? '#dc2626'
+                : variant === 'warning'
+                    ? '#d97706'
+                    : '#7940d5';
 
-    btn?.addEventListener('click', (e) => {
-        e.preventDefault();
-
-        const originalText = btn.innerHTML;
-        btn.innerHTML = 'Sending...';
-        btn.disabled = true;
-
-        const serviceID = "service_7jp8jke";
-        const templateID = "template_vh4vf5v";
-
-        emailjs.sendForm(serviceID, templateID, form)
-            .then(() => {
-                Toastify({
-                    text: "Message sent successfully!",
-                    duration: 3000,
-                    gravity: "top",
-                    position: "right",
-                    style: {
-                        background: "linear-gradient(to right, #00b09b, #96c93d)",
-                    },
-                }).showToast();
-                form.reset();
-                btn.innerHTML = originalText;
-                btn.disabled = false;
-            })
-            .catch((error) => {
-                console.log(error);
-                Toastify({
-                    text: "Failed to send message. Please try again later.",
-                    duration: 3000,
-                    gravity: "top",
-                    position: "right",
-                    style: {
-                        background: "linear-gradient(to right, #ff0000, #ff7e5f)",
-                    },
-                }).showToast();
-                btn.innerHTML = originalText;
-                btn.disabled = false;
-            });
-    });
-
-    document.getElementById('currentYear').textContent = new Date().getFullYear();
-
-    const mobileMenuBtn = document.getElementById('mobile-menu-button');
-    const mobileMenu = document.getElementById('mobile-menu');
-
-    mobileMenuBtn.addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
-    });
-
-    document.querySelectorAll('#mobile-menu a').forEach(link => {
-        link.addEventListener('click', () => {
-            mobileMenu.classList.add('hidden');
-        });
-    });
-
-    const sections = document.querySelectorAll('section[id]');
-    const navLinks = document.querySelectorAll('.nav-link');
-
-    function setActiveLink(id) {
-        navLinks.forEach(link => {
-            link.classList.remove('active');
-            const href = link.getAttribute('href');
-            if (href === `#${id}`) {
-                link.classList.add('active');
-            }
-        });
-    }
-
-    // Modern Scroll Spy using IntersectionObserver
-    const scrollObserverOptions = {
-        root: null,
-        rootMargin: '-40% 0px -40% 0px',
-        threshold: 0
+        Toastify({
+            text,
+            duration: 3200,
+            gravity: 'top',
+            position: 'right',
+            style: {
+                background,
+                borderRadius: '12px',
+                fontFamily: 'Poppins, sans-serif',
+                fontSize: '13px',
+                fontWeight: '500',
+                boxShadow: '0 10px 30px rgba(0, 0, 0, 0.35)',
+            },
+        }).showToast();
     };
 
-    const scrollObserver = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const id = entry.target.getAttribute('id');
-                setActiveLink(id);
-                
-                // Update URL hash without scroll jump
-                if (id !== 'hero') {
-                    history.replaceState(null, null, `#${id}`);
-                } else {
-                    history.replaceState(null, null, window.location.pathname + window.location.search);
-                }
+    // 1. Dual Theme Switcher (Dark / Light)
+    const themeBtns = document.querySelectorAll('[data-theme-btn]');
+    const mobileThemeToggle = document.getElementById('mobile-theme-toggle');
+    const mobileSun = document.getElementById('mobile-theme-icon-sun');
+    const mobileMoon = document.getElementById('mobile-theme-icon-moon');
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+
+    const applyTheme = (theme, persist = true) => {
+        const next = theme === 'light' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = next;
+
+        if (persist) {
+            try {
+                localStorage.setItem('theme', next);
+            } catch (_) {
+                // Ignore storage restrictions
             }
+        }
+
+        if (themeMeta) {
+            themeMeta.setAttribute('content', next === 'dark' ? '#000000' : '#ffffff');
+        }
+
+        themeBtns.forEach((btn) => {
+            const isActive = btn.dataset.themeBtn === next;
+            btn.setAttribute('aria-pressed', String(isActive));
+            btn.classList.toggle('theme-segment-active', isActive);
+            btn.classList.toggle('theme-segment-inactive', !isActive);
         });
-    }, scrollObserverOptions);
 
-    sections.forEach(section => scrollObserver.observe(section));
-
-    // Handle initial load and manual hash changes
-    const handleLocation = () => {
-        const hash = window.location.hash.substring(1);
-        if (hash) {
-            setActiveLink(hash);
-            const target = document.getElementById(hash);
-            if (target) target.scrollIntoView({ behavior: 'smooth' });
-        } else {
-            setActiveLink('hero');
+        if (mobileThemeToggle && mobileSun && mobileMoon) {
+            const isDark = next === 'dark';
+            mobileSun.classList.toggle('hidden', !isDark);
+            mobileMoon.classList.toggle('hidden', isDark);
+            mobileThemeToggle.setAttribute(
+                'aria-label',
+                isDark ? 'Switch to light theme' : 'Switch to dark theme'
+            );
+            mobileThemeToggle.setAttribute(
+                'title',
+                isDark ? 'Switch to light theme' : 'Switch to dark theme'
+            );
         }
     };
 
-    window.addEventListener('hashchange', handleLocation);
-    window.addEventListener('load', handleLocation);
+    applyTheme(document.documentElement.dataset.theme || 'dark', false);
 
-    const observerOptions = {
-        root: null,
-        rootMargin: '0px',
-        threshold: 0.15
-    };
-
-    const observer = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('active');
-                observer.unobserve(entry.target);
-            }
-        });
-    }, observerOptions);
-
-    document.querySelectorAll('.reveal').forEach(el => {
-        observer.observe(el);
+    themeBtns.forEach((btn) => {
+        btn.addEventListener('click', () => applyTheme(btn.dataset.themeBtn));
     });
 
+    mobileThemeToggle?.addEventListener('click', () => {
+        const current = document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
+        applyTheme(current === 'dark' ? 'light' : 'dark');
+    });
+
+    // 2. Resume Upward Popover
+    const resumeTrigger = document.getElementById('resume-trigger');
+    const resumeMenu = document.getElementById('resume-menu');
+    const resumeChevron = document.getElementById('resume-chevron');
+
+    const setResumeMenuOpen = (open) => {
+        if (!resumeTrigger || !resumeMenu) return;
+        resumeMenu.classList.toggle('hidden', !open);
+        resumeTrigger.setAttribute('aria-expanded', String(open));
+        if (resumeChevron) {
+            resumeChevron.classList.toggle('rotate-180', open);
+        }
+    };
+
+    resumeTrigger?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isClosed = resumeMenu?.classList.contains('hidden');
+        setResumeMenuOpen(Boolean(isClosed));
+    });
+
+    resumeMenu?.querySelectorAll('a').forEach((item) => {
+        item.addEventListener('click', () => setResumeMenuOpen(false));
+    });
+
+    document.addEventListener('click', (e) => {
+        if (
+            resumeMenu &&
+            !resumeMenu.classList.contains('hidden') &&
+            !resumeMenu.contains(e.target) &&
+            !resumeTrigger?.contains(e.target)
+        ) {
+            setResumeMenuOpen(false);
+        }
+    });
+
+    // 3. Copy Email Action
+    const srStatus = document.getElementById('sr-status');
+    const copyText = async (text) => {
+        if (navigator.clipboard && window.isSecureContext) {
+            await navigator.clipboard.writeText(text);
+            return;
+        }
+        const helper = document.createElement('textarea');
+        helper.value = text;
+        helper.setAttribute('readonly', '');
+        helper.style.position = 'fixed';
+        helper.style.opacity = '0';
+        document.body.appendChild(helper);
+        helper.select();
+        document.execCommand('copy');
+        document.body.removeChild(helper);
+    };
+
+    document.querySelectorAll('[data-copy-email]').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+            try {
+                await copyText(EMAIL_ADDRESS);
+                if (srStatus) srStatus.textContent = 'Email address copied to clipboard.';
+                showToast('Email copied to clipboard');
+            } catch (_) {
+                showToast(`Email: ${EMAIL_ADDRESS}`, 'warning');
+            }
+        });
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            setResumeMenuOpen(false);
+        }
+    });
+
+    // 4. Contact Form (EmailJS + reCAPTCHA)
+    if (typeof emailjs !== 'undefined') {
+        emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+    }
+
+    const form = document.getElementById('contact-form');
+    const submitBtn = document.getElementById('contact-submit');
+
+    form?.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        if (typeof grecaptcha !== 'undefined' && !grecaptcha.getResponse()) {
+            showToast('Please complete the reCAPTCHA verification.', 'warning');
+            return;
+        }
+
+        if (typeof emailjs === 'undefined') {
+            showToast('Mail service unavailable right now. Please email directly.', 'error');
+            return;
+        }
+
+        const originalText = submitBtn ? submitBtn.textContent : 'Send message';
+        if (submitBtn) {
+            submitBtn.textContent = 'Sending...';
+            submitBtn.disabled = true;
+        }
+
+        emailjs
+            .sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, form)
+            .then(() => {
+                showToast('Message sent successfully!');
+                form.reset();
+                if (typeof grecaptcha !== 'undefined') grecaptcha.reset();
+            })
+            .catch((error) => {
+                console.error('EmailJS error:', error);
+                showToast('Failed to send message. Please try again later.', 'error');
+            })
+            .finally(() => {
+                if (submitBtn) {
+                    submitBtn.textContent = originalText;
+                    submitBtn.disabled = false;
+                }
+            });
+    });
+
+    // 6. Current Year
+    const yearEl = document.getElementById('currentYear');
+    if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 });
-
-

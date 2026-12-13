@@ -1,402 +1,1639 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Job Okosun | Software & AI Engineer</title>
+    <title>Job Okosun | Software &amp; AI Engineer</title>
     <meta name="title" content="Job Okosun | Software & AI Engineer">
-    <meta name="description" content="Portfolio of Job Okosun, a Software and AI Engineer based in Abuja, Nigeria. Specializing in scalable web applications, mobile apps, and AI-driven solutions.">
-    <meta name="keywords" content="Job Okosun, Software Engineer, AI Engineer, Full Stack Developer, Frontend, Backend, React, Node.js, Python, Machine Learning, Abuja, Nigeria, Portfolio">
+    <meta name="description" content="Portfolio of Job Okosun, a Software and AI Engineer based in Abuja, Nigeria. Specializing in scalable web applications, desktop apps, and AI-driven solutions.">
+    <meta name="keywords" content="Job Okosun, Software Engineer, AI Engineer, Full Stack Developer, Frontend, Backend, React, Angular, Node.js, Python, Abuja, Nigeria, Portfolio">
     <meta name="author" content="Job Okosun">
     <meta name="robots" content="index, follow">
     <meta name="language" content="English">
+    <link rel="canonical" href="https://jobokosun.com/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://jobokosun.com/">
     <meta property="og:title" content="Job Okosun | Software & AI Engineer">
-    <meta property="og:description" content="Portfolio of Job Okosun, a Software and AI Engineer based in Abuja, Nigeria. Specializing in scalable web applications, mobile apps, and AI-driven solutions.">
+    <meta property="og:description" content="Portfolio of Job Okosun, a Software and AI Engineer based in Abuja, Nigeria. Specializing in scalable web applications, desktop apps, and AI-driven solutions.">
     <meta property="og:image" content="https://jobokosun.com/assets/og-image.jpg">
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://jobokosun.com/">
     <meta property="twitter:title" content="Job Okosun | Software & AI Engineer">
-    <meta property="twitter:description" content="Portfolio of Job Okosun, a Software and AI Engineer based in Abuja, Nigeria. Specializing in scalable web applications, mobile apps, and AI-driven solutions.">
+    <meta property="twitter:description" content="Portfolio of Job Okosun, a Software and AI Engineer based in Abuja, Nigeria. Specializing in scalable web applications, desktop apps, and AI-driven solutions.">
     <meta property="twitter:image" content="https://jobokosun.com/assets/og-image.jpg">
-    <meta name="theme-color" content="#18191b">
+    <meta name="theme-color" content="#000000">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23000000'/%3E%3Ctext x='13' y='43' font-family='system-ui,sans-serif' font-size='28' font-weight='700' fill='%23ffffff'%3EJO%3C/text%3E%3Ccircle cx='50' cy='40' r='4.5' fill='%23c6ff34'/%3E%3C/svg%3E">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme');
+                var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+                document.documentElement.dataset.theme = theme;
+                var meta = document.querySelector('meta[name="theme-color"]');
+                if (meta) meta.setAttribute('content', theme === 'dark' ? '#000000' : '#ffffff');
+            } catch (e) {
+                document.documentElement.dataset.theme = 'dark';
+            }
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
-    <link rel="stylesheet" href="injdex.css">
     <script src="tailwind.config.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="showcases.css">
 </head>
-<body class="bg-brand-bg text-brand-gray antialiased selection:bg-brand-blue selection:text-white overflow-x-hidden font-sans">
-    <nav id="navbar" class="hidden fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-2rem)] md:w-auto max-w-max bg-white/90 backdrop-blur-md rounded-full transition-all duration-300 shadow-lg border border-black/5 reveal">
-        <div class="flex items-center justify-between px-6 py-3 gap-8 xl:gap-16">
-            <a href="/" class="text-xl font-display font-bold text-brand-dark hover:text-brand-blue transition-colors whitespace-nowrap">JO.</a>
-            <div class="hidden md:flex items-center space-x-1">
-                <a href="#hero" class="text-brand-dark hover:bg-brand-lightGray transition-colors px-5 py-2.5 rounded-full text-sm font-medium whitespace-nowrap">Home</a>
-                <a href="#about" class="text-brand-dark hover:bg-brand-lightGray transition-colors px-5 py-2.5 rounded-full text-sm font-medium whitespace-nowrap">About</a>
-                <a href="#experience" class="text-brand-dark hover:bg-brand-lightGray transition-colors px-5 py-2.5 rounded-full text-sm font-medium whitespace-nowrap">Experience</a>
-                <a href="#projects" class="text-brand-dark hover:bg-brand-lightGray transition-colors px-5 py-2.5 rounded-full text-sm font-medium whitespace-nowrap">Projects</a>
-                <a href="#contact" class="text-brand-dark hover:bg-brand-lightGray transition-colors px-5 py-2.5 rounded-full text-sm font-medium whitespace-nowrap">Contact</a>
-            </div>
-            <div class="hidden md:flex items-center space-x-3 border-l border-brand-lightGray pl-6 ml-2">
-                <a href="https://github.com/jobson-okosun" target="_blank" class="w-10 h-10 rounded-full bg-brand-lightGray flex items-center justify-center text-brand-dark hover:bg-brand-blue hover:text-white transition-colors" title="GitHub">
-                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.074 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12.017C22 6.484 17.522 2 12 2Z" clip-rule="evenodd" /></svg>
-                </a>
-                <a href="#" target="_blank" class="w-10 h-10 rounded-full bg-brand-lightGray flex items-center justify-center text-brand-dark hover:bg-brand-blue hover:text-white transition-colors" title="LinkedIn">
-                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                </a>
-            </div>
-            <div class="md:hidden">
-                <button id="mobile-menu-button" class="text-brand-dark p-2">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
-                </button>
-            </div>
-        </div>
-        <div id="mobile-menu" class="hidden md:hidden bg-white mt-2 absolute w-full left-0 rounded-3xl p-4 shadow-xl border border-black/5">
-            <div class="space-y-1">
-                <a href="#hero" class="block text-brand-dark hover:bg-brand-lightGray rounded-xl py-3 px-4 font-medium">Home</a>
-                <a href="#about" class="block text-brand-dark hover:bg-brand-lightGray rounded-xl py-3 px-4 font-medium">About</a>
-                <a href="#experience" class="block text-brand-dark hover:bg-brand-lightGray rounded-xl py-3 px-4 font-medium">Experience</a>
-                <a href="#projects" class="block text-brand-dark hover:bg-brand-lightGray rounded-xl py-3 px-4 font-medium">Projects</a>
-                <a href="#contact" class="block text-brand-dark hover:bg-brand-lightGray rounded-xl py-3 px-4 font-medium">Contact</a>
-            </div>
-        </div>
-    </nav>
-    <main class="relative z-10 max-w-[1400px] mx-auto px-4 md:px-8 pt-16 pb-24 grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6 auto-rows-[minmax(240px,auto)]">
-        <div id="hero" class="col-span-1 md:col-span-2 lg:col-span-2 row-span-2 bg-brand-dark rounded-bento p-6 sm:p-8 md:p-14 flex flex-col justify-center relative overflow-hidden group reveal">
-            <div class="relative z-10">
-                <h1 class="font-display text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-8 tracking-tight leading-[1.15]">
-                    Job Okosun <span class="text-white/20 font-light mx-2 md:mx-4">|</span> <span class="text-brand-blue block sm:inline mt-2 sm:mt-0">Software & AI Engineer</span>
-                </h1>
-                <p class="text-lg md:text-xl text-white/70 mb-10 max-w-lg leading-relaxed font-medium">
-                    I architect and develop scalable, secure, and reliable software products and AI-driven solutions. Based in Abuja, Nigeria, with 6+ years of experience.
-                </p>
-                <div class="flex flex-col sm:flex-row items-center gap-4">
-                    <a href="#projects" class="inline-flex items-center justify-center px-8 py-4 font-bold text-white bg-brand-blue rounded-full hover:bg-blue-600 transition-colors w-full sm:w-auto text-base">
-                        Explore My Work
-                    </a>
-                    <a href="./assets/JOB-OKOSUN-CV.pdf" download class="inline-flex items-center justify-center px-8 py-4 font-bold text-brand-dark bg-white rounded-full hover:bg-gray-50 transition-colors shadow-sm w-full sm:w-auto text-base">
-                        Get Resume
-                    </a>
-                    <div class="flex items-center gap-3 mt-2 sm:mt-0 sm:ml-2">
-                        <a href="https://github.com/jobson-okosun" target="_blank" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white hover:text-brand-dark transition-colors" title="GitHub">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.074 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12.017C22 6.484 17.522 2 12 2Z" clip-rule="evenodd" /></svg>
-                        </a>
-                        <a href="https://www.linkedin.com/in/jobson-okosun/" target="_blank" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-white hover:text-brand-dark transition-colors" title="LinkedIn">
-                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div id="about" class="col-span-1 md:col-span-1 lg:col-span-2 row-span-2 bg-blue-100 rounded-bento p-6 sm:p-8 md:p-14 flex flex-col justify-center reveal delay-100">
-            <h2 class="font-display text-3xl md:text-4xl font-bold text-blue-800 mb-6">About Me</h2>
-            <div class="space-y-4 text-brand-gray text-base leading-relaxed overflow-y-auto bento-scroll pr-4">
-                <p>
-                    I am <strong class="text-blue-800 font-semibold">Job Idiahi Okosun</strong>, a Software and AI Engineer at Multilent Softwares and IT Solutions, based in Abuja, Nigeria. With a Bachelor of Science degree in Computer Science, my journey in tech is fueled by a passion for solving complex, real-world problems through elegant code and intelligent systems.
-                </p>
-                <p>
-                    Over the last <strong class="text-brand-blue font-bold">6+ years</strong>, I have focused on architecting and developing scalable, secure, and reliable web and mobile applications from the ground up. Whether it is a highly concurrent fintech backend, a seamless cross-platform desktop application, or managing enterprise-grade database queries—I build systems designed to perform and last.
-                </p>
-                <p>
-                    I thrive in dynamic, fast-paced environments and possess excellent communication skills. I consistently lead teams and mentor junior engineers, ensuring high code quality through rigorous automated testing and smooth CI/CD operations.
-                </p>
-            </div>
-        </div>
-        <div id="skills" class="col-span-1 md:col-span-3 lg:col-span-4 bg-white rounded-bento p-6 sm:p-8 md:p-14 flex flex-col border-2 border-brand-lightGray reveal">
-            <div class="mb-10">
-                <h2 class="font-display text-4xl font-bold text-brand-dark mb-4">Technical Skills</h2>
-                <p class="text-brand-gray text-lg max-w-2xl">I adapt quickly to various project requirements, utilizing a modern stack to deliver robust solutions.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="md:col-span-2 bg-brand-dark rounded-[2rem] p-6 sm:p-8 md:p-12 flex flex-col hover:-translate-y-1 hover:shadow-xl transition-all duration-300 min-h-[300px] lg:min-h-[340px]">
-                    <h3 class="font-display text-2xl font-bold text-white mb-2">Frontend</h3>
-                    <p class="text-white/80 text-sm leading-relaxed mb-6">Building responsive and interactive user interfaces with modern frameworks, focusing on usability, accessibility, and performance.</p>
-                    <div class="mt-auto flex flex-wrap gap-2">
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-dark shadow-sm">React</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-dark shadow-sm">Angular</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-dark shadow-sm">TypeScript</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-dark shadow-sm">JavaScript</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-dark shadow-sm">HTML/CSS</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-dark shadow-sm">Tailwind</span>
-                    </div>
-                </div>
-                <div class="md:col-span-1 md:row-span-2 bg-brand-orange rounded-[2rem] p-6 sm:p-8 md:p-10 flex flex-col hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
-                    <h3 class="font-display text-2xl font-bold text-white mb-2">Backend & Databases</h3>
-                    <p class="text-white/90 text-sm leading-relaxed mb-6">Creating robust server-side applications, fast APIs, and secure integrations ensuring high scalability. Architecting efficient data storage and caching layers.</p>
-                    <div class="mt-auto flex flex-wrap gap-2">
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-orange shadow-sm">Node.js</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-orange shadow-sm">Nest.js</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-orange shadow-sm">Express.js</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-orange shadow-sm">PHP</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-orange shadow-sm">Python</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-orange shadow-sm">FastAPI</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-orange shadow-sm">MySQL</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-orange shadow-sm">MongoDB</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-orange shadow-sm">Redis</span>
-                    </div>
-                </div>
-                <div class="md:col-span-1 bg-brand-blue rounded-[2rem] p-6 sm:p-8 flex flex-col hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
-                    <h3 class="font-display text-2xl font-bold text-white mb-2">DevOps & Tooling</h3>
-                    <p class="text-white/90 text-sm leading-relaxed mb-6">Architecting cloud solutions, streamlining deployment pipelines, and ensuring code quality through rigorous automated testing.</p>
-                    <div class="mt-auto flex flex-wrap gap-2">
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-blue shadow-sm">AWS</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-blue shadow-sm">Docker</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-blue shadow-sm">Git</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-blue shadow-sm">Jest</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-blue shadow-sm">Cypress</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-brand-blue shadow-sm">Tauri</span>
-                    </div>
-                </div>
-                <div class="md:col-span-1 bg-violet-500 rounded-[2rem] p-6 sm:p-8 flex flex-col hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
-                    <h3 class="font-display text-2xl font-bold text-white mb-2">AI & Machine Learning</h3>
-                    <p class="text-white/90 text-sm leading-relaxed mb-6">Designing intelligent models, prompt engineering, and building AI-driven apps.</p>
-                    <div class="mt-auto flex flex-wrap gap-2">
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-violet-600 shadow-sm">Python</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-violet-600 shadow-sm">OpenAI API</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-violet-600 shadow-sm">LangChain</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-violet-600 shadow-sm">TensorFlow</span>
-                        <span class="px-5 py-2 bg-white rounded-full text-sm font-extrabold text-violet-600 shadow-sm">PyTorch</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div id="experience" class="col-span-1 md:col-span-3 lg:col-span-4 row-span-2 bg-white rounded-bento p-6 sm:p-8 md:p-14 flex flex-col border-2 border-brand-lightGray reveal">
-            <h2 class="font-display text-4xl font-bold text-brand-dark mb-10">Professional Experience</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
-                <div class="relative pl-6 border-l-2 border-brand-lightGray">
-                    <div class="absolute left-[-9px] top-2 w-4 h-4 bg-brand-blue rounded-full border-4 border-white"></div>
-                    <div class="mb-1 text-sm font-bold text-brand-blue tracking-wide">06/2025 - Present &bull; Abuja</div>
-                    <h3 class="text-xl font-bold text-brand-dark mb-1">Software Engineer (Frontend)</h3>
-                    <h4 class="text-base text-brand-dark/70 font-semibold mb-3">Multilent Software and IT solutions</h4>
-                    <ul class="text-brand-gray text-sm space-y-2 list-disc list-inside">
-                        <li>Developed new web, desktop, and hybrid apps from UI/UX specs.</li>
-                        <li>Maintained and enhanced production systems for stability.</li>
-                        <li>Conducted unit, integration, and regression testing.</li>
-                        <li>Acted as team lead, coordinating and reviewing code.</li>
-                        <li>Monitored on-site software usage, providing expert support.</li>
-                    </ul>
-                </div>
-                <div class="relative pl-6 border-l-2 border-brand-lightGray">
-                    <div class="absolute left-[-9px] top-2 w-4 h-4 bg-brand-dark rounded-full border-4 border-white"></div>
-                    <div class="mb-1 text-sm font-bold text-brand-dark tracking-wide">08/2022 - 05/2025 &bull; Lagos</div>
-                    <h3 class="text-xl font-bold text-brand-dark mb-1">Software Engineer</h3>
-                    <h4 class="text-base text-brand-dark/70 font-semibold mb-3">Mira Technologies</h4>
-                    <ul class="text-brand-gray text-sm space-y-2 list-disc list-inside">
-                        <li>Translated UI/UX designs into functional front-end code.</li>
-                        <li>Supported API integrations for Fintech softwares.</li>
-                        <li>Built numerous scalable APIs and backend services.</li>
-                        <li>Assisted in CI/CD pipelines to streamline deployment.</li>
-                    </ul>
-                </div>
-                <div class="relative pl-6 border-l-2 border-brand-lightGray">
-                    <div class="absolute left-[-9px] top-2 w-4 h-4 bg-brand-orange rounded-full border-4 border-white"></div>
-                    <div class="mb-1 text-sm font-bold text-brand-orange tracking-wide">05/2021 - 05/2022 &bull; Abeokuta</div>
-                    <h3 class="text-xl font-bold text-brand-dark mb-1">NYSC (BIT)</h3>
-                    <h4 class="text-base text-brand-dark/70 font-semibold mb-3">Bureau of Information</h4>
-                    <ul class="text-brand-gray text-sm space-y-2 list-disc list-inside">
-                        <li>Improved and maintained database systems for office records.</li>
-                        <li>Provided IT support and training for staff.</li>
-                        <li>Volunteered as a STEM tutor.</li>
-                    </ul>
-                </div>
-                <div class="relative pl-6 border-l-2 border-brand-lightGray">
-                    <div class="absolute left-[-9px] top-2 w-4 h-4 bg-green-500 rounded-full border-4 border-white"></div>
-                    <div class="mb-1 text-sm font-bold text-green-600 tracking-wide">04/2020 - 05/2021 &bull; Abuja</div>
-                    <h3 class="text-xl font-bold text-brand-dark mb-1">Software Engineer</h3>
-                    <h4 class="text-base text-brand-dark/70 font-semibold mb-3">Rymkys Enterprise</h4>
-                    <ul class="text-brand-gray text-sm space-y-2 list-disc list-inside">
-                        <li>Optimized REST APIs (15% reduction in response time).</li>
-                        <li>Developed and maintained server-side logic.</li>
-                        <li>Implemented new client-side features.</li>
-                    </ul>
-                </div>
-                <div class="relative pl-6 border-l-2 border-brand-lightGray">
-                    <div class="absolute left-[-9px] top-2 w-4 h-4 bg-purple-500 rounded-full border-4 border-white"></div>
-                    <div class="mb-1 text-sm font-bold text-purple-600 tracking-wide">11/2019 - 04/2020 &bull; Edo</div>
-                    <h3 class="text-xl font-bold text-brand-dark mb-1">Software Engineer</h3>
-                    <h4 class="text-base text-brand-dark/70 font-semibold mb-3">Harvadcom Consult</h4>
-                    <ul class="text-brand-gray text-sm space-y-2 list-disc list-inside">
-                        <li>Integrated MVC patterns into an information management system.</li>
-                        <li>Deployed applications to cloud platforms and monitored performance.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-        <div id="education" class="col-span-1 md:col-span-2 lg:col-span-4 bg-white rounded-bento p-6 sm:p-8 md:p-14 flex flex-col justify-center border-2 border-brand-lightGray reveal">
-            <h2 class="font-display text-3xl font-bold text-brand-dark mb-8">Education & Certificates</h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-brand-lightGray rounded-[2rem] p-8">
-                    <span class="text-xs font-bold text-brand-dark uppercase tracking-wider mb-2 block">11/2015 - 11/2019</span>
-                    <h3 class="font-display text-xl font-bold text-brand-dark mb-1">B.Sc Computer Science</h3>
-                    <p class="text-sm font-semibold text-brand-blue mb-4">Ambrose Alli University</p>
-                    <p class="text-sm text-brand-gray">Awarded for completing the study of bachelor of science degree.</p>
-                </div>
-                <div class="bg-brand-lightGray rounded-[2rem] p-8">
-                    <span class="text-xs font-bold text-brand-dark uppercase tracking-wider mb-2 block">05/2018 - 11/2018</span>
-                    <h3 class="font-display text-xl font-bold text-brand-dark mb-1">Software Design</h3>
-                    <p class="text-sm font-semibold text-brand-blue mb-4">Harvadcom Consult</p>
-                    <p class="text-sm text-brand-gray">Professional certificate in software development and practical design.</p>
-                </div>
-                <div class="bg-brand-lightGray rounded-[2rem] p-8">
-                    <span class="text-xs font-bold text-brand-dark uppercase tracking-wider mb-2 block">Volunteering</span>
-                    <h3 class="font-display text-xl font-bold text-brand-dark mb-1">Certificate of Appreciation</h3>
-                    <p class="text-sm font-semibold text-brand-blue mb-4">Bureau of Information</p>
-                    <p class="text-sm text-brand-gray">Awarded in recognition of volunteer work as a STEM program tutor.</p>
-                </div>
-            </div>
-        </div>
-        <div id="projects" class="col-span-1 md:col-span-3 lg:col-span-4 bg-white rounded-bento p-6 sm:p-8 md:p-14 border-2 border-brand-lightGray reveal">
-            <h2 class="font-display text-4xl font-bold text-brand-dark mb-10">Featured Projects</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="col-span-1 bg-brand-lightGray/30 border-2 border-brand-lightGray rounded-[2rem] p-4 md:p-6 flex flex-col group hover:border-brand-blue/30 transition-colors">
-                    <div class="w-full h-56 rounded-3xl overflow-hidden bg-white mb-6 relative shadow-sm">
-                        <img src="./assets/liteHQ.png" alt="LiteHQ" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
-                        <span class="absolute top-4 right-4 px-3 py-1 bg-white/90 backdrop-blur-sm text-[10px] font-bold uppercase tracking-widest text-brand-blue rounded-full shadow-sm">WIP</span>
-                    </div>
-                    <div class="px-2 pb-2 flex flex-col flex-grow">
-                        <h3 class="text-2xl font-bold text-brand-dark mb-3">LiteHQ</h3>
-                        <p class="text-brand-gray text-sm leading-relaxed mb-6 flex-grow">A high-performance database IDE built for modern engineering workflows. Features a low-latency, high-density interface for schema exploration.</p>
-                        <div class="flex flex-wrap gap-2 mb-6">
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">Electron</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">Angular</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">TypeScript</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">Tailwind</span>
+<body class="bg-canvas text-ink antialiased font-sans">
+    <div class="min-h-screen w-full lg:flex">
+        <!-- Left Sticky Sidebar (Desktop) / Rounded Profile Card (Mobile) -->
+        <aside id="hero" class="w-full lg:w-[400px] lg:shrink-0 lg:sticky lg:top-0 lg:h-[100svh] lg:hairline-r flex flex-col">
+            <div class="mx-4 mt-5 rounded-3xl border border-[var(--border-hairline)] bg-[var(--surface-card)] p-6 lg:mx-0 lg:mt-0 lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 flex flex-col flex-1 lg:min-h-0">
+                <div class="sidebar-body lg:flex-1 lg:overflow-y-auto lg:px-8 lg:pt-8 lg:pb-6 flex flex-col gap-5 lg:gap-6">
+                    <!-- Identity Lockup -->
+                    <div class="flex items-center justify-between gap-3">
+                        <div class="flex items-center gap-3.5 min-w-0">
+                            <img
+                                src="./assets/og-image.jpg"
+                                alt="Job Okosun"
+                                class="w-11 h-11 rounded-full object-cover object-top grayscale hover:grayscale-0 transition-all duration-300 border border-[var(--border-hairline)] shrink-0"
+                            >
+                            <div class="min-w-0">
+                                <h1 class="text-[17px] lg:text-[15px] font-semibold lg:font-bold leading-[1.4] lg:leading-[1.5] text-ink truncate">
+                                    Job Okosun
+                                </h1>
+                                <p class="text-[14px] lg:text-[13px] leading-[1.5] text-ink-60 truncate">
+                                    Software &amp; AI Engineer
+                                </p>
+                            </div>
                         </div>
-                        <a href="#" class="inline-flex items-center gap-2 text-sm font-bold text-brand-blue hover:text-blue-800 transition-colors mt-auto w-max group/link">
-                            Live Preview 
-                            <svg class="w-4 h-4 transform group-hover/link:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                        </a>
-                    </div>
-                </div>
-                <div class="col-span-1 bg-brand-lightGray/30 border-2 border-brand-lightGray rounded-[2rem] p-4 md:p-6 flex flex-col group hover:border-brand-blue/30 transition-colors">
-                    <div class="w-full h-56 rounded-3xl overflow-hidden bg-white mb-6 relative shadow-sm">
-                        <img src="./assets/course-link.png" alt="CourseLink" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
-                    </div>
-                    <div class="px-2 pb-2 flex flex-col flex-grow">
-                        <h3 class="text-2xl font-bold text-brand-dark mb-3">CourseLink</h3>
-                        <p class="text-brand-gray text-sm leading-relaxed mb-6 flex-grow">An elegant modern learning management platform. Features a vibrant glassmorphic dashboard showcasing courses and wishlists.</p>
-                        <div class="flex flex-wrap gap-2 mb-6">
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">Angular</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">TypeScript</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">Tailwind</span>
-                        </div>
-                        <a href="https://courselink-snowy.vercel.app" target="_blank" class="inline-flex items-center gap-2 text-sm font-bold text-brand-blue hover:text-blue-800 transition-colors mt-auto w-max group/link">
-                            Live Preview
-                            <svg class="w-4 h-4 transform group-hover/link:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                        </a>
-                    </div>
-                </div>
-                <div class="col-span-1 bg-brand-lightGray/30 border-2 border-brand-lightGray rounded-[2rem] p-4 md:p-6 flex flex-col group hover:border-brand-blue/30 transition-colors">
-                    <div class="w-full h-56 rounded-3xl overflow-hidden bg-white mb-6 relative shadow-sm">
-                        <img src="./assets/gazetteer.png" alt="Gazetteer" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
-                    </div>
-                    <div class="px-2 pb-2 flex flex-col flex-grow">
-                        <h3 class="text-2xl font-bold text-brand-dark mb-3">Gazetteer</h3>
-                        <p class="text-brand-gray text-sm leading-relaxed mb-6 flex-grow">Dynamic interactive world map built with Angular and Leaflet.js. Automatically highlights the user's country with switchable themes.</p>
-                        <div class="flex flex-wrap gap-2 mb-6">
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">Angular</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">TypeScript</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">Leaflet</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">Geoapify</span>
-                        </div>
-                        <div class="flex gap-4 mt-auto">
-                            <a href="https://jobson-okosun.github.io/gazetteer/" target="_blank" class="inline-flex items-center gap-2 text-sm font-bold text-brand-blue hover:text-blue-800 transition-colors group/link">
-                                Live View 
-                                <svg class="w-4 h-4 transform group-hover/link:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                            </a>
-                            <a href="https://github.com/jobson-okosun/gazetteer" target="_blank" class="text-sm font-bold text-brand-gray hover:text-brand-dark transition-colors flex items-center">Source Code</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-span-1 bg-brand-lightGray/30 border-2 border-brand-lightGray rounded-[2rem] p-4 md:p-6 flex flex-col group hover:border-brand-blue/30 transition-colors">
-                    <div class="w-full h-56 rounded-3xl overflow-hidden bg-white mb-6 relative shadow-sm">
-                        <img src="./assets/inkmind.png" alt="InkMind" class="w-full h-full object-cover object-left group-hover:scale-105 transition-transform duration-700">
-                    </div>
-                    <div class="px-2 pb-2 flex flex-col flex-grow">
-                        <h3 class="text-2xl font-bold text-brand-dark mb-3">InkMind API</h3>
-                        <p class="text-brand-gray text-sm leading-relaxed mb-6 flex-grow">A robust backend core for a modern note-taking application. Features comprehensive endpoints for authenticating users and managing notes.</p>
-                        <div class="flex flex-wrap gap-2 mb-6">
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">Node.js</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">Express.js</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">MongoDB</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">Agenda.js</span>
-                        </div>
-                        <a href="https://github.com/jobson-okosun/InkMind-API.git" target="_blank" class="inline-flex items-center gap-2 text-sm font-bold text-brand-blue hover:text-blue-800 transition-colors mt-auto w-max group/link">
-                            Source & Docs
-                            <svg class="w-4 h-4 transform group-hover/link:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
-                        </a>
-                    </div>
-                </div>
-                <div class="col-span-1 bg-brand-lightGray/30 border-2 border-brand-lightGray rounded-[2rem] p-4 md:p-6 flex flex-col group hover:border-brand-blue/30 transition-colors">
-                    <div class="w-full h-56 rounded-3xl overflow-hidden bg-white mb-6 relative shadow-sm">
-                        <img src="./assets/Autocheck-API.png" alt="Autocheck API" class="w-full h-full object-cover object-left group-hover:scale-105 transition-transform duration-700">
-                    </div>
-                    <div class="px-2 pb-2 flex flex-col flex-grow">
-                        <h3 class="text-2xl font-bold text-brand-dark mb-3">Autocheck API</h3>
-                        <p class="text-brand-gray text-sm leading-relaxed mb-6 flex-grow">Backend service designed to streamline vehicle valuation and loan application processes via VIN lookup for external systems.</p>
-                        <div class="flex flex-wrap gap-2 mb-6">
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">Nest.js</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">TypeORM</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">TypeScript</span>
-                            <span class="px-3 py-1 bg-white border border-black/5 rounded-full text-xs font-bold text-brand-dark shadow-sm">Jest</span>
-                        </div>
-                        <a href="https://github.com/jobson-okosun/Autocheck-API.git" target="_blank" class="inline-flex items-center gap-2 text-sm font-bold text-brand-blue hover:text-blue-800 transition-colors mt-auto w-max group/link">
-                            Source & Docs
-                            <svg class="w-4 h-4 transform group-hover/link:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div id="contact" class="col-span-1 md:col-span-3 lg:col-span-4 bg-brand-dark rounded-bento p-6 sm:p-8 md:p-16 reveal">
-             <div class="flex flex-col md:flex-row gap-16">
-                 <div class="flex-1">
-                     <h2 class="font-display text-5xl font-bold text-white mb-6">Let's talk.</h2>
-                     <p class="text-white/60 text-lg mb-12 max-w-md">Reach out to discuss a project, ask a question, or just say hello.</p>
-                     <div class="space-y-6">
-                        <div>
-                            <p class="text-white/40 text-sm font-bold uppercase tracking-wider mb-2">Email</p>
-                            <a href="mailto:jobsonokosun@gmail.com" class="text-xl text-white hover:text-brand-blue transition-colors">jobsonokosun@gmail.com</a>
-                        </div>
-                        <div>
-                            <p class="text-white/40 text-sm font-bold uppercase tracking-wider mb-2">Phone</p>
-                            <a href="tel:+2347053127291" class="text-xl text-white hover:text-brand-blue transition-colors">+(234) 705 312 7291</a>
-                        </div>
-                        <div>
-                            <p class="text-white/40 text-sm font-bold uppercase tracking-wider mb-2">Location</p>
-                            <p class="text-xl text-white">Abuja, Nigeria</p>
-                        </div>
-                     </div>
-                 </div>
-                 <div class="flex-1 bg-white/5 rounded-3xl p-8">
-                     <form class="space-y-6" id="contact-form">
-                        <div>
-                            <input type="text" id="name" name="name" class="w-full bg-white/10 border-none rounded-xl px-5 py-4 text-base text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-brand-blue transition-all" placeholder="Your Name" required>
-                        </div>
-                        <div>
-                            <input type="email" id="email_" name="email_" class="w-full bg-white/10 border-none rounded-xl px-5 py-4 text-base text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-brand-blue transition-all" placeholder="Your Email" required>
-                        </div>
-                        <div>
-                            <textarea id="message" name="message" rows="4" class="w-full bg-white/10 border-none rounded-xl px-5 py-4 text-base text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-brand-blue transition-all resize-none bento-scroll" placeholder="Tell me about your project..." required></textarea>
-                        </div>
-                        <div class="g-recaptcha scale-90 origin-left mb-2" data-sitekey="6LdHB7ssAAAAACyrrumJSqjAH7NevL0qDr_X3Er6" data-theme="dark"></div>
-                        <button type="submit" class="w-full bg-brand-blue hover:bg-blue-600 text-white font-bold py-4 px-8 rounded-full transition-all text-lg">
-                            Send Message
+                        <!-- Mobile Theme Toggle (No Navbar) -->
+                        <button
+                            type="button"
+                            id="mobile-theme-toggle"
+                            class="lg:hidden h-9 w-9 rounded-xl tile-btn press flex items-center justify-center shrink-0"
+                            aria-label="Switch color theme"
+                            title="Switch color theme"
+                        >
+                            <svg id="mobile-theme-icon-sun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="12" cy="12" r="4"></circle>
+                                <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"></path>
+                            </svg>
+                            <svg id="mobile-theme-icon-moon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+                            </svg>
                         </button>
-                    </form>
-                 </div>
-             </div>
-        </div>
-    </main>
-    <footer class="text-center py-8">
-        <p class="text-brand-gray text-sm font-medium">
-            &copy; <span id="currentYear"></span> Job Okosun. All rights reserved.
-        </p>
-    </footer>
+                    </div>
+
+                    <!-- Concise Editorial Bio -->
+                    <p class="sidebar-bio text-[14px] leading-[1.6] text-ink-70">
+                        <strong class="font-medium text-ink">Full-stack &amp; AI engineer who ships end-to-end.</strong>
+                        6+ years architecting scalable web, desktop, fintech, and AI-driven software. B.Sc in Computer Science.
+                    </p>
+
+                    <!-- Availability & Location -->
+                    <p class="sidebar-bio text-[14px] leading-[1.6]">
+                        <span class="font-medium text-highlight">Open to full-time and contract roles</span>
+                        <span class="text-ink-60 mx-1">&middot;</span>
+                        <span class="text-ink">Remote &middot; Abuja, Nigeria (WAT, UTC+1)</span>
+                    </p>
+
+                    <!-- Career Snapshot Callout -->
+                    <div class="sidebar-callout border-l-2 border-highlight bg-[var(--highlight-wash)] px-3.5 py-3 rounded-r-xl">
+                        <p class="text-[12px] font-medium text-ink-60 mb-1">Currently &middot; Team Lead</p>
+                        <p class="text-[13px] leading-[1.55] text-ink">
+                            Leading web, desktop &amp; hybrid engineering at <span class="font-medium">Multilent Software and IT Solutions</span> &mdash; mentoring juniors, driving code quality, and shipping production systems.
+                        </p>
+                    </div>
+
+                    <!-- Desktop Section Jump Index -->
+                    <nav aria-label="Portfolio sections" class="hidden lg:block">
+                        <h2 class="text-[15px] font-semibold leading-[1.5] text-ink mb-2">Explore</h2>
+                        <ul class="divide-y divide-[var(--border-hairline)] border-t border-b border-[var(--border-hairline)]">
+                            <li>
+                                <a href="#projects" class="sidebar-nav-link group flex items-center justify-between gap-2.5 py-2.5 text-[14px] leading-[1.55] text-ink hover:text-ink-70 transition-colors">
+                                    <span>Featured work</span>
+                                    <span class="text-ink-60 group-hover:translate-x-0.5 group-hover:text-ink transition-all duration-150" aria-hidden="true">&rarr;</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#experience" class="sidebar-nav-link group flex items-center justify-between gap-2.5 py-2.5 text-[14px] leading-[1.55] text-ink hover:text-ink-70 transition-colors">
+                                    <span>Experience</span>
+                                    <span class="text-ink-60 group-hover:translate-x-0.5 group-hover:text-ink transition-all duration-150" aria-hidden="true">&rarr;</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#skills" class="sidebar-nav-link group flex items-center justify-between gap-2.5 py-2.5 text-[14px] leading-[1.55] text-ink hover:text-ink-70 transition-colors">
+                                    <span>Technical stack</span>
+                                    <span class="text-ink-60 group-hover:translate-x-0.5 group-hover:text-ink transition-all duration-150" aria-hidden="true">&rarr;</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#education" class="sidebar-nav-link group flex items-center justify-between gap-2.5 py-2.5 text-[14px] leading-[1.55] text-ink hover:text-ink-70 transition-colors">
+                                    <span>Education &amp; certificates</span>
+                                    <span class="text-ink-60 group-hover:translate-x-0.5 group-hover:text-ink transition-all duration-150" aria-hidden="true">&rarr;</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#contact" class="sidebar-nav-link group flex items-center justify-between gap-2.5 py-2.5 text-[14px] leading-[1.55] text-ink hover:text-ink-70 transition-colors">
+                                    <span>Let's talk</span>
+                                    <span class="text-ink-60 group-hover:translate-x-0.5 group-hover:text-ink transition-all duration-150" aria-hidden="true">&rarr;</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Pinned Desktop Bottom Action Bar -->
+                <div class="hidden lg:flex sidebar-footer mt-auto hairline-t px-8 py-5 items-center justify-between gap-3 relative">
+                    <div class="flex items-center gap-2">
+                        <button
+                            type="button"
+                            data-copy-email
+                            class="h-9 w-9 rounded-xl tile-btn press flex items-center justify-center"
+                            aria-label="Copy email address"
+                            title="Copy email (jobsonokosun@gmail.com)"
+                        >
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                            </svg>
+                        </button>
+                        <a
+                            href="https://github.com/jobson-okosun"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="h-9 w-9 rounded-xl tile-btn press flex items-center justify-center"
+                            aria-label="GitHub profile"
+                            title="GitHub"
+                        >
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.074 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" clip-rule="evenodd" />
+                            </svg>
+                        </a>
+                        <a
+                            href="https://www.linkedin.com/in/jobson-okosun/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="h-9 w-9 rounded-xl tile-btn press flex items-center justify-center"
+                            aria-label="LinkedIn profile"
+                            title="LinkedIn"
+                        >
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                        </a>
+                        <a
+                            href="#contact"
+                            class="h-9 w-9 rounded-xl tile-btn press flex items-center justify-center"
+                            aria-label="Send a message"
+                            title="Let's talk"
+                        >
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m22 8-10 6L2 8"></path>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <!-- Resume CTA & Upward Popover -->
+                    <div class="relative">
+                        <button
+                            type="button"
+                            id="resume-trigger"
+                            aria-expanded="false"
+                            aria-haspopup="menu"
+                            aria-controls="resume-menu"
+                            class="h-9 px-3 rounded-xl bg-primary hover:bg-primary-hover text-white text-[14px] font-medium inline-flex items-center gap-2 press"
+                        >
+                            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6M16 13H8M16 17H8M10 9H8"></path>
+                            </svg>
+                            <span>Resume</span>
+                            <svg id="resume-chevron" class="w-3.5 h-3.5 transition-transform duration-150" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m18 15-6-6-6 6"></path>
+                            </svg>
+                        </button>
+                        <div
+                            id="resume-menu"
+                            role="menu"
+                            class="hidden absolute right-0 bottom-full mb-2.5 min-w-[196px] rounded-2xl bg-menu border border-[var(--border-hairline)] p-1.5 shadow-[var(--shadow-menu)] z-30"
+                        >
+                            <a
+                                href="./assets/JOB-OKOSUN-CV.pdf"
+                                download
+                                role="menuitem"
+                                class="flex items-center justify-between gap-3 px-3 py-2 rounded-xl text-[13px] font-medium text-ink hover:bg-[var(--surface-tile)] transition-colors"
+                            >
+                                <span>Download PDF</span>
+                                <span class="text-ink-60" aria-hidden="true">&darr;</span>
+                            </a>
+                            <a
+                                href="./assets/JOB-OKOSUN-CV.pdf"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                role="menuitem"
+                                class="flex items-center justify-between gap-3 px-3 py-2 rounded-xl text-[13px] font-medium text-ink hover:bg-[var(--surface-tile)] transition-colors"
+                            >
+                                <span>View in browser</span>
+                                <span class="text-ink-60" aria-hidden="true">&nearr;</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile Card Action Bar -->
+                <div class="mt-5 pt-5 hairline-t flex flex-col gap-3.5 lg:hidden">
+                    <div class="flex items-center gap-2">
+                        <button
+                            type="button"
+                            data-copy-email
+                            class="h-9 w-9 rounded-xl tile-btn press flex items-center justify-center"
+                            aria-label="Copy email address"
+                            title="Copy email (jobsonokosun@gmail.com)"
+                        >
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                            </svg>
+                        </button>
+                        <a
+                            href="https://github.com/jobson-okosun"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="h-9 w-9 rounded-xl tile-btn press flex items-center justify-center"
+                            aria-label="GitHub profile"
+                        >
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.074 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" clip-rule="evenodd" />
+                            </svg>
+                        </a>
+                        <a
+                            href="https://www.linkedin.com/in/jobson-okosun/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="h-9 w-9 rounded-xl tile-btn press flex items-center justify-center"
+                            aria-label="LinkedIn profile"
+                        >
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-2 gap-2.5">
+                        <a
+                            href="#contact"
+                            class="h-10 px-3 rounded-xl bg-ink text-canvas text-[14px] font-medium inline-flex items-center justify-center gap-2 press"
+                        >
+                            <span>Reach out</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="m22 8-10 6L2 8"></path>
+                            </svg>
+                        </a>
+                        <a
+                            href="./assets/JOB-OKOSUN-CV.pdf"
+                            download
+                            class="h-10 px-3 rounded-xl bg-primary hover:bg-primary-hover text-white text-[14px] font-medium inline-flex items-center justify-center gap-2 press"
+                        >
+                            <span>Resume</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <span id="sr-status" class="sr-only" aria-live="polite"></span>
+        </aside>
+
+        <!-- Mobile Diagonal Hatch Section Divider -->
+        <div class="hatch-divider my-6 lg:hidden" aria-hidden="true"></div>
+
+        <!-- Right Main Content Pane -->
+        <main id="work" class="flex-1 min-w-0">
+            <!-- Top Utility Row (Pane Header + Segmented Theme Toggle) -->
+            <div class="hairline-b px-5 sm:px-8 lg:px-12 py-5 lg:h-[76px] flex items-center justify-between gap-4">
+                <h2 class="text-[21px] lg:text-[23px] font-semibold tracking-[-0.23px] leading-[1.5] text-ink">
+                    Featured work
+                </h2>
+                <div class="hidden lg:inline-flex items-center gap-1 rounded-xl p-1 bg-[var(--surface-tile)]" role="group" aria-label="Color theme">
+                    <button
+                        type="button"
+                        data-theme-btn="light"
+                        aria-pressed="false"
+                        class="h-[30px] px-2.5 rounded-lg text-[14px] font-medium tracking-[-0.14px] inline-flex items-center gap-1.5 press theme-segment-inactive"
+                    >
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path stroke-linecap="round" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"></path>
+                        </svg>
+                        <span>Light</span>
+                    </button>
+                    <button
+                        type="button"
+                        data-theme-btn="dark"
+                        aria-pressed="true"
+                        class="h-[30px] px-2.5 rounded-lg text-[14px] font-medium tracking-[-0.14px] inline-flex items-center gap-1.5 press theme-segment-active"
+                    >
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"></path>
+                        </svg>
+                        <span>Dark</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Section 1: Featured Projects -->
+            <section id="projects" aria-label="Featured projects">
+                <!-- Project 1: LiteHQ (Live Interactive Database IDE Stage) -->
+                <article class="px-5 sm:px-8 lg:px-12 py-10 lg:py-12 hairline-b rise-in">
+                    <div class="showcase-viewport">
+                        <div class="showcase-hud">
+                            <span class="showcase-live-badge"><span class="showcase-live-dot"></span>LIVE</span>
+                            <button
+                                type="button"
+                                data-expand-showcase
+                                data-caption="LiteHQ — High-performance desktop database IDE for schema exploration."
+                                class="showcase-expand-btn"
+                                aria-label="Expand LiteHQ live preview"
+                                title="Expand live preview"
+                            >
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="showcase-stage bg-[#0b0d10]" data-showcase="litehq">
+                            <div class="h-full flex flex-col">
+                                <!-- Top Window Chrome -->
+                                <div class="h-11 pl-4 pr-36 border-b border-white/10 bg-[#101318] flex items-center justify-between">
+                                    <div class="flex items-center gap-3">
+                                        <div class="flex items-center gap-1.5">
+                                            <span class="w-2.5 h-2.5 rounded-full bg-rose-500/80"></span>
+                                            <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+                                        </div>
+                                        <span class="text-[13px] font-semibold text-white tracking-tight flex items-center gap-1.5">
+                                            <span class="w-2 h-2 rounded-sm bg-cyan-400"></span>
+                                            LiteHQ
+                                        </span>
+                                        <span class="h-4 w-px bg-white/10 mx-1"></span>
+                                        <span class="px-2.5 py-1 rounded-md bg-white/[0.06] text-[11px] text-zinc-200 flex items-center gap-1.5">
+                                            <span class="w-1.5 h-1.5 rounded-full bg-[#c6ff34]"></span>
+                                            postgres-prod
+                                        </span>
+                                        <span class="px-2.5 py-1 rounded-md text-[11px] text-zinc-500">analytics-replica</span>
+                                    </div>
+                                    <div class="flex items-center gap-2 font-mono-code text-[11px] text-zinc-400">
+                                        <span class="px-2 py-0.5 rounded bg-cyan-400/10 text-cyan-300 border border-cyan-400/25" id="litehq-latency">3.4 ms</span>
+                                        <span class="px-2 py-0.5 rounded bg-white/5 text-zinc-400">PostgreSQL 16</span>
+                                    </div>
+                                </div>
+
+                                <!-- Body Split -->
+                                <div class="flex-1 flex min-h-0">
+                                    <!-- Schema Sidebar -->
+                                    <div class="w-[230px] border-r border-white/10 bg-[#0d1014] p-3.5 flex flex-col gap-3">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Databases</span>
+                                            <span class="text-[10px] font-mono-code text-cyan-400">3 schemas</span>
+                                        </div>
+                                        <div class="px-2.5 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.07] text-[11px] text-zinc-500">
+                                            Search tables...
+                                        </div>
+                                        <div class="space-y-1">
+                                            <p class="text-[11px] font-medium text-zinc-400 px-1.5 py-1">postgres &rsaquo; tables</p>
+                                            <button
+                                                type="button"
+                                                data-litehq-table="pg_stat_statements"
+                                                class="sc-table-item is-active w-full text-left px-2.5 py-2 rounded-lg border border-transparent text-[12px] font-mono-code flex items-center justify-between"
+                                            >
+                                                <span class="truncate">pg_stat_statements</span>
+                                            </button>
+                                            <button
+                                                type="button"
+                                                data-litehq-table="auth.users"
+                                                class="sc-table-item w-full text-left px-2.5 py-2 rounded-lg border border-transparent text-[12px] font-mono-code text-zinc-300 hover:bg-white/[0.04] flex items-center justify-between"
+                                            >
+                                                <span class="truncate">auth.users</span>
+                                            </button>
+                                            <button
+                                                type="button"
+                                                data-litehq-table="realtime.messages"
+                                                class="sc-table-item w-full text-left px-2.5 py-2 rounded-lg border border-transparent text-[12px] font-mono-code text-zinc-300 hover:bg-white/[0.04] flex items-center justify-between"
+                                            >
+                                                <span class="truncate">realtime.messages</span>
+                                            </button>
+                                        </div>
+                                        <div class="mt-auto p-2.5 rounded-xl bg-white/[0.03] border border-white/[0.07] text-[11px] text-zinc-400">
+                                            <p class="text-zinc-200 font-medium mb-0.5">Indexed Read</p>
+                                            <p class="text-[10px] text-zinc-500">Zero-copy virtualized grid</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Query + Data Grid -->
+                                    <div class="flex-1 flex flex-col min-w-0 bg-[#0b0d10]">
+                                        <div class="px-4 py-3 border-b border-white/10 flex items-center justify-between gap-3 bg-[#0f1216]">
+                                            <div class="flex items-center gap-2 min-w-0">
+                                                <span class="px-2.5 py-1 rounded-lg bg-cyan-400/15 border border-cyan-400/30 text-cyan-300 text-[11px] font-semibold">Data</span>
+                                                <span id="litehq-records" class="px-2 py-0.5 rounded bg-white/[0.06] text-[10px] font-mono-code text-zinc-300">640 RECORDS</span>
+                                                <span class="text-[11px] text-zinc-500 ml-2">Structure</span>
+                                                <span class="text-[11px] text-zinc-500 ml-1">Indexes</span>
+                                            </div>
+                                            <div class="flex items-center gap-2 shrink-0">
+                                                <button
+                                                    type="button"
+                                                    id="litehq-run-btn"
+                                                    class="sc-tab px-3.5 py-1.5 rounded-lg bg-cyan-400 hover:bg-cyan-300 text-[#061216] text-[11px] font-bold tracking-wide"
+                                                >
+                                                    RUN QUERY
+                                                </button>
+                                            </div>
+                                        </div>
+
+                                        <div class="px-4 py-2.5 border-b border-white/10 bg-[#0d1014] flex items-center justify-between gap-4">
+                                            <code id="litehq-query" class="font-mono-code text-[11px] text-zinc-200 truncate">
+                                                SELECT queryid, calls, mean_exec_time, query FROM extensions.pg_stat_statements LIMIT 100;
+                                            </code>
+                                            <span id="litehq-breadcrumb" class="font-mono-code text-[10px] text-zinc-500 shrink-0">
+                                                postgres &rsaquo; extensions &rsaquo; pg_stat_statements
+                                            </span>
+                                        </div>
+
+                                        <div class="flex-1 overflow-hidden">
+                                            <table class="w-full border-collapse">
+                                                <thead>
+                                                    <tr id="litehq-thead" class="bg-[#0e1116]"></tr>
+                                                </thead>
+                                                <tbody id="litehq-tbody"></tbody>
+                                            </table>
+                                        </div>
+
+                                        <div class="h-8 px-4 border-t border-white/10 bg-[#0d1014] flex items-center justify-between text-[11px] text-zinc-500 font-mono-code">
+                                            <span>Showing rows 1–6</span>
+                                            <span class="text-emerald-400">Connected &bull; SSL TLS 1.3</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Ghost Demo Cursor -->
+                            <div class="demo-cursor" style="transform: translate3d(130px, 180px, 0);">
+                                <span class="demo-cursor-ring"></span>
+                                <svg width="20" height="24" viewBox="0 0 20 24" fill="none" aria-hidden="true">
+                                    <path d="M2 2L17 11.5L10.2 13.4L6.8 20.5L2 2Z" fill="#0b0d10" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mt-6 text-[19px] sm:text-[21px] lg:text-[23px] font-normal leading-[1.5] tracking-[-0.23px] text-ink max-w-[860px]">
+                        Building <span class="font-medium text-ink">LiteHQ</span>, a high-performance desktop database IDE built for low-latency schema exploration and modern engineering workflows.
+                        <span class="inline-flex items-center rounded-xl bg-[var(--highlight-tint)] px-2.5 py-0.5 text-[13px] font-medium text-highlight ml-1.5 align-middle">In development</span>
+                    </p>
+                    <p class="mt-2.5 text-[14px] lg:text-[16px] leading-[1.5] text-ink-60">
+                        Desktop Database IDE &middot; Electron &middot; Angular &middot; TypeScript &middot; Tailwind
+                    </p>
+                </article>
+
+                <!-- Project 2: CourseLink (Live Interactive EdTech Dashboard Stage) -->
+                <article class="px-5 sm:px-8 lg:px-12 py-10 lg:py-12 hairline-b">
+                    <div class="showcase-viewport">
+                        <div class="showcase-hud">
+                            <span class="showcase-live-badge"><span class="showcase-live-dot"></span>LIVE</span>
+                            <button
+                                type="button"
+                                data-expand-showcase
+                                data-caption="CourseLink — Modern learning management platform and course dashboard."
+                                class="showcase-expand-btn"
+                                aria-label="Expand CourseLink live preview"
+                                title="Expand live preview"
+                            >
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="showcase-stage bg-[#f3f4f6] text-[#1e2939] p-4 flex flex-col gap-3" data-showcase="courselink">
+                            <!-- Floating Top Navigation Bar (Clear of top-right HUD) -->
+                            <div class="mr-[112px] h-[52px] rounded-2xl bg-white/90 backdrop-blur-md border border-gray-200/80 px-4 flex items-center justify-between gap-3 shrink-0">
+                                <div class="flex items-center gap-4 min-w-0">
+                                    <span class="text-[19px] font-bold tracking-tight text-black shrink-0">CourseLink</span>
+                                    <div class="h-8 w-[210px] rounded-full bg-white border border-gray-200 pl-3.5 pr-1 flex items-center justify-between">
+                                        <span class="text-[10.5px] text-gray-400 truncate">Search for courses here...</span>
+                                        <span class="w-6 h-6 rounded-full bg-[#8200db] text-white flex items-center justify-center shrink-0" aria-hidden="true">
+                                            <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                                <circle cx="11" cy="11" r="7"></circle>
+                                                <path stroke-linecap="round" d="m20 20-3.5-3.5"></path>
+                                            </svg>
+                                        </span>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <button type="button" data-cl-view-btn="home" class="cl-nav-tab is-active px-2.5 py-1 rounded-xl flex flex-col items-center justify-center text-[10px] font-medium text-gray-800">
+                                        <svg class="w-3.5 h-3.5 mb-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1v-9.5Z"></path>
+                                        </svg>
+                                        <span>Home</span>
+                                    </button>
+                                    <button type="button" data-cl-view-btn="player" class="cl-nav-tab px-2.5 py-1 rounded-xl flex flex-col items-center justify-center text-[10px] font-medium text-gray-600 hover:bg-gray-100">
+                                        <svg class="w-3.5 h-3.5 mb-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0v6"></path>
+                                        </svg>
+                                        <span>Courses</span>
+                                    </button>
+                                    <span class="px-2.5 py-1 rounded-xl flex flex-col items-center justify-center text-[10px] font-medium text-gray-600">
+                                        <svg class="w-3.5 h-3.5 mb-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"></path>
+                                        </svg>
+                                        <span>Library</span>
+                                    </span>
+                                    <span class="px-2.5 py-1 rounded-xl flex flex-col items-center justify-center text-[10px] font-medium text-gray-600">
+                                        <svg class="w-3.5 h-3.5 mb-0.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h8m-8 4h5m-7 6 2.5-2.5H19a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h1v2Z"></path>
+                                        </svg>
+                                        <span class="inline-flex items-center gap-1">Messages<span class="w-1.5 h-1.5 rounded-full bg-red-500"></span></span>
+                                    </span>
+                                </div>
+                                <div class="w-8 h-8 rounded-full bg-[#8200db] text-white text-[11px] font-bold flex items-center justify-center shrink-0">JO</div>
+                            </div>
+
+                            <!-- View 1: Home Dashboard -->
+                            <div id="cl-view-home" class="flex-1 flex flex-col gap-3 min-h-0">
+                                <!-- Magenta-to-Purple Hero Banner -->
+                                <div class="h-[132px] rounded-3xl bg-gradient-to-r from-[#e12afb] to-[#ad46ff] px-7 py-4 flex items-center justify-between relative overflow-hidden shadow-md shrink-0">
+                                    <span class="cl-blob w-20 h-20 -top-4 left-[28%]"></span>
+                                    <span class="cl-blob w-12 h-12 bottom-2 left-[18%]"></span>
+                                    <span class="cl-blob w-28 h-28 -bottom-10 right-[22%]"></span>
+                                    <div class="relative z-10">
+                                        <h3 class="text-[20px] font-bold text-white leading-[1.2] mb-2.5">
+                                            Sharpen Your Skills With<br>Professional Online Courses
+                                        </h3>
+                                        <button type="button" data-cl-view-btn="player" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black text-white text-[11px] font-medium hover:bg-neutral-900 transition-colors cursor-pointer">
+                                            <span>Subscribe Now</span>
+                                            <span class="w-4 h-4 rounded-full bg-white text-black flex items-center justify-center">
+                                                <svg class="w-2.5 h-2.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                            </span>
+                                        </button>
+                                    </div>
+                                    <div class="relative z-10 flex items-center gap-2.5 bg-white/15 backdrop-blur-md border border-white/25 rounded-2xl px-4 py-2.5 text-white">
+                                        <div class="w-9 h-9 rounded-full bg-white text-[#8200db] flex items-center justify-center font-bold text-[12px]">4.8</div>
+                                        <div>
+                                            <p class="text-[11px] font-semibold leading-tight">Bar Exam Audio</p>
+                                            <p class="text-[10px] text-white/80">1,240+ active learners</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 4-Column White KPI Stat Strip -->
+                                <div class="grid grid-cols-4 gap-3 shrink-0">
+                                    <div class="rounded-2xl bg-white px-3.5 py-2.5 flex items-center gap-3">
+                                        <span class="w-8 h-8 rounded-full bg-[#faf5ff] text-[#9810fa] flex items-center justify-center shrink-0">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 18v-6a9 9 0 0 1 18 0v6M5 18a2 2 0 0 0 2 2h1v-5H7a2 2 0 0 0-2 2Zm14 0a2 2 0 0 1-2 2h-1v-5h1a2 2 0 0 1 2 2Z"/></svg>
+                                        </span>
+                                        <div>
+                                            <p id="cl-listens-count" class="text-[11px] font-semibold text-[#6a7282] leading-none mb-1">0</p>
+                                            <p class="text-[12px] font-bold text-[#1e2939] leading-none">Your Listens</p>
+                                        </div>
+                                    </div>
+                                    <div class="rounded-2xl bg-white px-3.5 py-2.5 flex items-center gap-3">
+                                        <span class="w-8 h-8 rounded-full bg-[#faf5ff] text-[#9810fa] flex items-center justify-center shrink-0">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2M9 5h6m-6 7 2 2 4-4"/></svg>
+                                        </span>
+                                        <div>
+                                            <p id="cl-wishlist-count" class="text-[11px] font-semibold text-[#6a7282] leading-none mb-1">0</p>
+                                            <p class="text-[12px] font-bold text-[#1e2939] leading-none">Wishlist</p>
+                                        </div>
+                                    </div>
+                                    <div class="rounded-2xl bg-white px-3.5 py-2.5 flex items-center gap-3">
+                                        <span class="w-8 h-8 rounded-full bg-[#faf5ff] text-[#9810fa] flex items-center justify-center shrink-0">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v3H4V7Zm2 3v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-9m-8 4h4"/></svg>
+                                        </span>
+                                        <div>
+                                            <p class="text-[11px] font-semibold text-[#6a7282] leading-none mb-1">0</p>
+                                            <p class="text-[12px] font-bold text-[#1e2939] leading-none">Archived</p>
+                                        </div>
+                                    </div>
+                                    <div class="rounded-2xl bg-white px-3.5 py-2.5 flex items-center gap-3">
+                                        <span class="w-8 h-8 rounded-full bg-[#faf5ff] text-[#9810fa] flex items-center justify-center shrink-0">
+                                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.4-1.4A2 2 0 0 1 18 14.2V11a6 6 0 1 0-12 0v3.2c0 .5-.2 1-.6 1.4L4 17h5m6 0a3 3 0 1 1-6 0h6Z"/></svg>
+                                        </span>
+                                        <div>
+                                            <p class="text-[11px] font-semibold text-[#6a7282] leading-none mb-1">0 of 10</p>
+                                            <p class="text-[12px] font-bold text-[#1e2939] leading-none">Reminders</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Continue Watching Section -->
+                                <div class="flex-1 flex flex-col gap-2 min-h-0">
+                                    <div class="flex items-center justify-between shrink-0">
+                                        <h3 class="text-[14px] font-bold text-[#1e2939]">Continue Watching</h3>
+                                        <div class="flex items-center gap-1.5">
+                                            <span class="w-6 h-6 rounded-full bg-white border border-gray-200 text-gray-500 flex items-center justify-center text-[11px]">&lsaquo;</span>
+                                            <span class="w-6 h-6 rounded-full bg-white border border-gray-200 text-gray-500 flex items-center justify-center text-[11px]">&rsaquo;</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="grid grid-cols-4 gap-3 flex-1 min-h-0">
+                                        <!-- Card 1: Amber -->
+                                        <div class="rounded-2xl bg-white p-2.5 flex flex-col justify-between min-h-0">
+                                            <div class="h-[82px] rounded-xl bg-[#fe9a00] p-2.5 relative overflow-hidden flex flex-col justify-end">
+                                                <span class="cl-blob w-10 h-10 -top-2 left-4"></span>
+                                                <span class="cl-blob w-7 h-7 bottom-1 right-6"></span>
+                                                <button type="button" data-cl-heart="property" class="cl-heart-btn absolute top-2 right-2 w-6 h-6 rounded-full bg-black/20 text-white flex items-center justify-center" aria-label="Toggle Property Law wishlist">
+                                                    <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                                                </button>
+                                                <p class="relative z-10 text-[11px] font-black uppercase text-white leading-tight">PROPERTY LAW PRACTICE</p>
+                                                <p class="relative z-10 text-[9px] italic text-white/95">- John Doe</p>
+                                            </div>
+                                            <div class="mt-2 flex flex-col flex-1 justify-between">
+                                                <div>
+                                                    <span class="inline-block px-1.5 py-0.5 rounded bg-[#faf5ff] text-[#9810fa] text-[8.5px] font-bold uppercase tracking-wide mb-1">PROPERTY LAW PRACTICE</span>
+                                                    <h4 class="text-[11px] font-bold text-black leading-tight line-clamp-2">General Overview and Applicable laws</h4>
+                                                </div>
+                                                <div>
+                                                    <div class="flex items-center justify-between mt-1.5 mb-1.5">
+                                                        <div class="flex items-center -space-x-1.5">
+                                                            <span class="w-4 h-4 rounded-full bg-gray-200 border border-white text-[6.5px] font-bold text-gray-600 flex items-center justify-center">JO</span>
+                                                            <span class="w-4 h-4 rounded-full bg-gray-200 border border-white text-[6.5px] font-bold text-gray-600 flex items-center justify-center">JO</span>
+                                                            <span class="px-1 h-4 rounded-full bg-[#fce7f3] text-[#ec4899] text-[8px] font-bold flex items-center justify-center">+124</span>
+                                                        </div>
+                                                        <button type="button" data-cl-play="property" data-cl-title="Property Law Practice" data-cl-sub="General Overview and Applicable laws" class="sc-play w-7 h-7 rounded-full bg-[#9810fa] hover:bg-[#8200db] text-white flex items-center justify-center" aria-label="Play Property Law Practice">
+                                                            <svg class="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                                        </button>
+                                                    </div>
+                                                    <div class="h-1 w-full rounded-full bg-gray-100 overflow-hidden">
+                                                        <div class="h-full w-[45%] bg-[#9810fa] rounded-full"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Card 2: Blue -->
+                                        <div class="rounded-2xl bg-white p-2.5 flex flex-col justify-between min-h-0">
+                                            <div class="h-[82px] rounded-xl bg-[#2b7fff] p-2.5 relative overflow-hidden flex flex-col justify-end">
+                                                <span class="cl-blob w-9 h-9 -top-2 left-5"></span>
+                                                <span class="cl-blob w-8 h-8 bottom-0 right-5"></span>
+                                                <button type="button" data-cl-heart="civil" class="cl-heart-btn absolute top-2 right-2 w-6 h-6 rounded-full bg-black/20 text-white flex items-center justify-center" aria-label="Toggle Civil Litigation wishlist">
+                                                    <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                                                </button>
+                                                <p class="relative z-10 text-[11px] font-black uppercase text-white leading-tight">CIVIL LITIGATION</p>
+                                                <p class="relative z-10 text-[9px] italic text-white/95">- John Doe</p>
+                                            </div>
+                                            <div class="mt-2 flex flex-col flex-1 justify-between">
+                                                <div>
+                                                    <span class="inline-block px-1.5 py-0.5 rounded bg-[#faf5ff] text-[#9810fa] text-[8.5px] font-bold uppercase tracking-wide mb-1">CIVIL LITIGATION</span>
+                                                    <h4 class="text-[11px] font-bold text-black leading-tight line-clamp-2">Deeds and Power of Attorney</h4>
+                                                </div>
+                                                <div>
+                                                    <div class="flex items-center justify-between mt-1.5 mb-1.5">
+                                                        <div class="flex items-center -space-x-1.5">
+                                                            <span class="w-4 h-4 rounded-full bg-gray-200 border border-white text-[6.5px] font-bold text-gray-600 flex items-center justify-center">JO</span>
+                                                            <span class="w-4 h-4 rounded-full bg-gray-200 border border-white text-[6.5px] font-bold text-gray-600 flex items-center justify-center">JO</span>
+                                                            <span class="px-1 h-4 rounded-full bg-[#fce7f3] text-[#ec4899] text-[8px] font-bold flex items-center justify-center">+27</span>
+                                                        </div>
+                                                        <button type="button" data-cl-play="civil" data-cl-title="Civil Litigation" data-cl-sub="Deeds and Power of Attorney" class="sc-play w-7 h-7 rounded-full bg-[#9810fa] hover:bg-[#8200db] text-white flex items-center justify-center" aria-label="Play Civil Litigation">
+                                                            <svg class="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                                        </button>
+                                                    </div>
+                                                    <div class="h-1 w-full rounded-full bg-gray-100 overflow-hidden">
+                                                        <div class="h-full w-[35%] bg-[#9810fa] rounded-full"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Card 3: Blue -->
+                                        <div class="rounded-2xl bg-white p-2.5 flex flex-col justify-between min-h-0">
+                                            <div class="h-[82px] rounded-xl bg-[#2b7fff] p-2.5 relative overflow-hidden flex flex-col justify-end">
+                                                <span class="cl-blob w-10 h-10 -top-3 left-6"></span>
+                                                <span class="cl-blob w-7 h-7 bottom-1 right-4"></span>
+                                                <button type="button" data-cl-heart="ethics" class="cl-heart-btn absolute top-2 right-2 w-6 h-6 rounded-full bg-black/20 text-white flex items-center justify-center" aria-label="Toggle Professional Ethics wishlist">
+                                                    <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                                                </button>
+                                                <p class="relative z-10 text-[10.5px] font-black uppercase text-white leading-tight">PROFESSIONAL ETHICS</p>
+                                                <p class="relative z-10 text-[9px] italic text-white/95">- John Doe</p>
+                                            </div>
+                                            <div class="mt-2 flex flex-col flex-1 justify-between">
+                                                <div>
+                                                    <span class="inline-block px-1.5 py-0.5 rounded bg-[#faf5ff] text-[#9810fa] text-[8.5px] font-bold uppercase tracking-wide mb-1">PROFESSIONAL ETHICS</span>
+                                                    <h4 class="text-[11px] font-bold text-black leading-tight line-clamp-2">Land Registration law Lagos &amp; taxation</h4>
+                                                </div>
+                                                <div>
+                                                    <div class="flex items-center justify-between mt-1.5 mb-1.5">
+                                                        <div class="flex items-center -space-x-1.5">
+                                                            <span class="w-4 h-4 rounded-full bg-gray-200 border border-white text-[6.5px] font-bold text-gray-600 flex items-center justify-center">JO</span>
+                                                            <span class="w-4 h-4 rounded-full bg-gray-200 border border-white text-[6.5px] font-bold text-gray-600 flex items-center justify-center">JO</span>
+                                                            <span class="px-1 h-4 rounded-full bg-[#fce7f3] text-[#ec4899] text-[8px] font-bold flex items-center justify-center">+67</span>
+                                                        </div>
+                                                        <button type="button" data-cl-play="ethics" data-cl-title="Professional Ethics" data-cl-sub="Land Registration law Lagos & taxation" class="sc-play w-7 h-7 rounded-full bg-[#9810fa] hover:bg-[#8200db] text-white flex items-center justify-center" aria-label="Play Professional Ethics">
+                                                            <svg class="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                                        </button>
+                                                    </div>
+                                                    <div class="h-1 w-full rounded-full bg-gray-100 overflow-hidden">
+                                                        <div class="h-full w-[60%] bg-[#9810fa] rounded-full"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Card 4: Slate -->
+                                        <div class="rounded-2xl bg-white p-2.5 flex flex-col justify-between min-h-0">
+                                            <div class="h-[82px] rounded-xl bg-[#6a7282] p-2.5 relative overflow-hidden flex flex-col justify-end">
+                                                <span class="cl-blob w-9 h-9 -top-2 left-5"></span>
+                                                <span class="cl-blob w-7 h-7 bottom-1 right-6"></span>
+                                                <button type="button" data-cl-heart="criminal" class="cl-heart-btn absolute top-2 right-2 w-6 h-6 rounded-full bg-black/20 text-white flex items-center justify-center" aria-label="Toggle Criminal Litigation wishlist">
+                                                    <svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                                                </button>
+                                                <p class="relative z-10 text-[10.5px] font-black uppercase text-white leading-tight">CRIMINAL LITIGATION</p>
+                                                <p class="relative z-10 text-[9px] italic text-white/95">- John Doe</p>
+                                            </div>
+                                            <div class="mt-2 flex flex-col flex-1 justify-between">
+                                                <div>
+                                                    <span class="inline-block px-1.5 py-0.5 rounded bg-[#faf5ff] text-[#9810fa] text-[8.5px] font-bold uppercase tracking-wide mb-1">CRIMINAL LITIGATION</span>
+                                                    <h4 class="text-[11px] font-bold text-black leading-tight line-clamp-2">Personal Representatives and Assent</h4>
+                                                </div>
+                                                <div>
+                                                    <div class="flex items-center justify-between mt-1.5 mb-1.5">
+                                                        <div class="flex items-center -space-x-1.5">
+                                                            <span class="w-4 h-4 rounded-full bg-gray-200 border border-white text-[6.5px] font-bold text-gray-600 flex items-center justify-center">JO</span>
+                                                            <span class="w-4 h-4 rounded-full bg-gray-200 border border-white text-[6.5px] font-bold text-gray-600 flex items-center justify-center">JO</span>
+                                                            <span class="px-1 h-4 rounded-full bg-[#fce7f3] text-[#ec4899] text-[8px] font-bold flex items-center justify-center">+210</span>
+                                                        </div>
+                                                        <button type="button" data-cl-play="criminal" data-cl-title="Criminal Litigation" data-cl-sub="Personal Representatives and Assent" class="sc-play w-7 h-7 rounded-full bg-[#9810fa] hover:bg-[#8200db] text-white flex items-center justify-center" aria-label="Play Criminal Litigation">
+                                                            <svg class="w-3.5 h-3.5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                                        </button>
+                                                    </div>
+                                                    <div class="h-1 w-full rounded-full bg-gray-100 overflow-hidden">
+                                                        <div class="h-full w-[28%] bg-[#9810fa] rounded-full"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- View 2: Course Audio Player (/app/courses/1) -->
+                            <div id="cl-view-player" class="hidden flex-1 grid grid-cols-12 gap-3.5 min-h-0">
+                                <div class="col-span-8 flex flex-col gap-3 min-h-0">
+                                    <!-- All Lessons Mini Strip -->
+                                    <div class="grid grid-cols-4 gap-2.5 shrink-0">
+                                        <button type="button" data-cl-lesson="0" class="cl-lesson-item is-active rounded-xl bg-white border border-gray-200 p-2.5 text-left">
+                                            <div class="flex items-center gap-2 mb-1">
+                                                <span class="w-5 h-5 rounded-full bg-[#faf5ff] text-[#9810fa] flex items-center justify-center text-[9px]">&#9654;</span>
+                                                <span class="text-[11px] font-semibold text-gray-800">lesson 0</span>
+                                            </div>
+                                            <p class="text-[10px] font-semibold text-gray-700 truncate">General Overview...</p>
+                                        </button>
+                                        <button type="button" data-cl-lesson="1" class="cl-lesson-item rounded-xl bg-white border border-gray-200 p-2.5 text-left">
+                                            <div class="flex items-center gap-2 mb-1">
+                                                <span class="w-5 h-5 rounded-full bg-[#faf5ff] text-[#9810fa] flex items-center justify-center text-[9px]">&#9654;</span>
+                                                <span class="text-[11px] font-semibold text-gray-800">lesson 1</span>
+                                            </div>
+                                            <p class="text-[10px] font-semibold text-gray-700 truncate">Deeds and Power...</p>
+                                        </button>
+                                        <button type="button" data-cl-lesson="2" class="cl-lesson-item rounded-xl bg-white border border-gray-200 p-2.5 text-left">
+                                            <div class="flex items-center gap-2 mb-1">
+                                                <span class="w-5 h-5 rounded-full bg-[#faf5ff] text-[#9810fa] flex items-center justify-center text-[9px]">&#9654;</span>
+                                                <span class="text-[11px] font-semibold text-gray-800">lesson 2</span>
+                                            </div>
+                                            <p class="text-[10px] font-semibold text-gray-700 truncate">Land Registration...</p>
+                                        </button>
+                                        <button type="button" data-cl-lesson="3" class="cl-lesson-item rounded-xl bg-white border border-gray-200 p-2.5 text-left">
+                                            <div class="flex items-center gap-2 mb-1">
+                                                <span class="w-5 h-5 rounded-full bg-[#faf5ff] text-[#9810fa] flex items-center justify-center text-[9px]">&#9654;</span>
+                                                <span class="text-[11px] font-semibold text-gray-800">lesson 3</span>
+                                            </div>
+                                            <p class="text-[10px] font-semibold text-gray-700 truncate">Personal Represe...</p>
+                                        </button>
+                                    </div>
+
+                                    <!-- Vibrant Purple Audio Player Canvas -->
+                                    <div class="flex-1 rounded-2xl bg-gradient-to-br from-[#ad46ff] via-[#9810fa] to-[#8200db] p-5 text-white flex flex-col justify-between relative overflow-hidden shadow-md">
+                                        <div class="flex items-start justify-between">
+                                            <div>
+                                                <h4 id="cl-player-title" class="text-[16px] font-bold leading-tight">Property Law Practice</h4>
+                                                <p id="cl-player-sub" class="text-[12px] text-white/85 mt-0.5">General Overview and Applicable laws</p>
+                                            </div>
+                                            <button type="button" data-cl-view-btn="home" class="px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 text-white text-[11px] font-medium transition-colors cursor-pointer">
+                                                &larr; Back to Home
+                                            </button>
+                                        </div>
+
+                                        <!-- Glowing Concentric Visualizer Ring -->
+                                        <div class="flex items-center justify-center my-auto">
+                                            <div class="cl-audio-ring w-28 h-28 rounded-full border-[3px] border-white/75 flex items-center justify-center bg-white/5">
+                                                <div class="w-20 h-20 rounded-full border border-white/40 flex items-center justify-center">
+                                                    <span class="w-3 h-3 rounded-full bg-white"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Bottom Player Controls -->
+                                        <div class="flex items-center gap-3">
+                                            <button type="button" id="cl-audio-toggle" class="w-9 h-9 rounded-full bg-white text-[#8200db] flex items-center justify-center shrink-0 cursor-pointer" aria-label="Toggle playback">
+                                                <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                            </button>
+                                            <span id="cl-audio-time" class="text-[11px] font-medium text-white/90 w-9">01:24</span>
+                                            <div class="flex-1 h-1.5 rounded-full bg-white/25 overflow-hidden">
+                                                <div id="cl-audio-progress" class="h-full w-[32%] bg-white rounded-full transition-all duration-300"></div>
+                                            </div>
+                                            <span class="text-[11px] font-medium text-white/90">05:44</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Right: Course Content Accordion -->
+                                <div class="col-span-4 rounded-2xl bg-white p-4 flex flex-col gap-3 min-h-0">
+                                    <div>
+                                        <h4 class="text-[14px] font-bold text-[#1e2939] mb-2">Course content</h4>
+                                        <div class="h-1 w-full rounded-full bg-gray-100 overflow-hidden">
+                                            <div id="cl-course-bar" class="h-full w-[38%] bg-[#9810fa] rounded-full transition-all duration-300"></div>
+                                        </div>
+                                    </div>
+                                    <div class="space-y-2 flex-1 overflow-hidden">
+                                        <button type="button" data-cl-lesson="0" class="cl-lesson-item is-active w-full text-left p-2.5 rounded-xl border border-gray-100 flex items-start gap-2.5">
+                                            <span class="w-6 h-6 rounded-full border-2 border-[#9810fa] text-[#9810fa] text-[10px] font-bold flex items-center justify-center shrink-0">1</span>
+                                            <div class="min-w-0">
+                                                <p class="text-[11px] font-bold text-gray-800 leading-snug">General Overview and Applicable laws</p>
+                                                <p class="text-[10px] text-gray-400 mt-0.5">10 mins</p>
+                                            </div>
+                                        </button>
+                                        <button type="button" data-cl-lesson="1" class="cl-lesson-item w-full text-left p-2.5 rounded-xl border border-gray-100 flex items-start gap-2.5">
+                                            <span class="w-6 h-6 rounded-full border-2 border-gray-200 text-gray-600 text-[10px] font-bold flex items-center justify-center shrink-0">2</span>
+                                            <div class="min-w-0">
+                                                <p class="text-[11px] font-bold text-gray-800 leading-snug">Deeds and Power of Attorney</p>
+                                                <p class="text-[10px] text-gray-400 mt-0.5">10 mins</p>
+                                            </div>
+                                        </button>
+                                        <button type="button" data-cl-lesson="2" class="cl-lesson-item w-full text-left p-2.5 rounded-xl border border-gray-100 flex items-start gap-2.5">
+                                            <span class="w-6 h-6 rounded-full border-2 border-gray-200 text-gray-600 text-[10px] font-bold flex items-center justify-center shrink-0">3</span>
+                                            <div class="min-w-0">
+                                                <p class="text-[11px] font-bold text-gray-800 leading-snug">Land Registration law Lagos</p>
+                                                <p class="text-[10px] text-gray-400 mt-0.5">10 mins</p>
+                                            </div>
+                                        </button>
+                                        <button type="button" data-cl-lesson="3" class="cl-lesson-item w-full text-left p-2.5 rounded-xl border border-gray-100 flex items-start gap-2.5">
+                                            <span class="w-6 h-6 rounded-full border-2 border-gray-200 text-gray-600 text-[10px] font-bold flex items-center justify-center shrink-0">4</span>
+                                            <div class="min-w-0">
+                                                <p class="text-[11px] font-bold text-gray-800 leading-snug">Personal Representatives &amp; Assent</p>
+                                                <p class="text-[10px] text-gray-400 mt-0.5">10 mins</p>
+                                            </div>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Ghost Demo Cursor -->
+                            <div class="demo-cursor" style="transform: translate3d(420px, 340px, 0);">
+                                <span class="demo-cursor-ring"></span>
+                                <svg width="20" height="24" viewBox="0 0 20 24" fill="none" aria-hidden="true">
+                                    <path d="M2 2L17 11.5L10.2 13.4L6.8 20.5L2 2Z" fill="#0b0d10" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mt-6 text-[19px] sm:text-[21px] lg:text-[23px] font-normal leading-[1.5] tracking-[-0.23px] text-ink max-w-[860px]">
+                        Engineered <a href="https://courselink-snowy.vercel.app" target="_blank" rel="noopener noreferrer" class="editorial-link">CourseLink</a>, a modern learning management platform featuring an interactive course dashboard and wishlist workflow.
+                    </p>
+                    <div class="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[14px] lg:text-[16px] leading-[1.5] text-ink-60">
+                        <span>EdTech Web App &middot; Angular &middot; TypeScript &middot; Tailwind</span>
+                        <span>&middot;</span>
+                        <a href="https://courselink-snowy.vercel.app" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-ink-70 transition-colors">
+                            Live preview &nearr;
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 3: Gazetteer (Live Interactive Geospatial Map Stage) -->
+                <article class="px-5 sm:px-8 lg:px-12 py-10 lg:py-12 hairline-b">
+                    <div class="showcase-viewport">
+                        <div class="showcase-hud">
+                            <span class="showcase-live-badge"><span class="showcase-live-dot"></span>LIVE</span>
+                            <button
+                                type="button"
+                                data-expand-showcase
+                                data-caption="Gazetteer — Interactive world map built with Angular, Leaflet.js, and Geoapify."
+                                class="showcase-expand-btn"
+                                aria-label="Expand Gazetteer live preview"
+                                title="Expand live preview"
+                            >
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div id="gz-map-surface" data-map-theme="dark" class="showcase-stage gazetteer-map-surface" data-showcase="gazetteer">
+                            <!-- Isometric / Topographic SVG World Map -->
+                            <svg class="absolute inset-0 w-full h-full" viewBox="0 0 960 540" fill="none" aria-hidden="true">
+                                <!-- Latitude / Longitude Grid -->
+                                <g stroke="rgba(255,255,255,0.05)" stroke-width="1">
+                                    <line x1="0" y1="90" x2="960" y2="90"/><line x1="0" y1="180" x2="960" y2="180"/>
+                                    <line x1="0" y1="270" x2="960" y2="270"/><line x1="0" y1="360" x2="960" y2="360"/>
+                                    <line x1="0" y1="450" x2="960" y2="450"/>
+                                    <line x1="160" y1="0" x2="160" y2="540"/><line x1="320" y1="0" x2="320" y2="540"/>
+                                    <line x1="480" y1="0" x2="480" y2="540"/><line x1="640" y1="0" x2="640" y2="540"/>
+                                    <line x1="800" y1="0" x2="800" y2="540"/>
+                                </g>
+                                <!-- Stylized Continents -->
+                                <g fill="rgba(255,255,255,0.045)" stroke="rgba(255,255,255,0.12)" stroke-width="1.2">
+                                    <!-- North America -->
+                                    <path d="M115 115 L265 95 L305 160 L255 245 L180 265 L130 205 Z"/>
+                                    <!-- South America -->
+                                    <path d="M235 285 L315 305 L335 395 L270 475 L235 415 Z"/>
+                                    <!-- Europe -->
+                                    <path d="M435 110 L555 95 L575 170 L465 185 L430 155 Z"/>
+                                    <!-- Africa (Nigeria Highlight Region) -->
+                                    <path d="M445 205 L560 200 L615 275 L575 415 L495 435 L465 320 L425 270 Z"/>
+                                    <!-- Asia -->
+                                    <path d="M585 95 L830 110 L860 230 L765 290 L645 270 L595 190 Z"/>
+                                    <!-- Australia -->
+                                    <path d="M745 360 L850 365 L865 445 L765 450 Z"/>
+                                </g>
+                                <!-- Animated Geospatial Arcs -->
+                                <path d="M500 280 Q350 205 205 204" stroke="#c6ff34" stroke-opacity="0.45" stroke-width="1.5" class="animate-flow-dash"/>
+                                <path d="M500 280 Q475 215 475 150" stroke="#7940d5" stroke-opacity="0.65" stroke-width="1.5" class="animate-flow-dash"/>
+                                <path d="M500 280 Q660 190 795 190" stroke="#c6ff34" stroke-opacity="0.45" stroke-width="1.5" class="animate-flow-dash"/>
+                            </svg>
+
+                            <!-- Floating Map Theme Switcher (Left) -->
+                            <div class="absolute left-5 top-5 z-20 flex flex-col gap-1.5 p-1.5 rounded-2xl bg-[#0e1116]/85 backdrop-blur-md border border-white/10">
+                                <button type="button" data-gz-layer="dark" class="sc-layer-btn is-active px-3 py-2 rounded-xl border border-transparent text-[11px] font-medium text-zinc-300 text-left">Dark</button>
+                                <button type="button" data-gz-layer="satellite" class="sc-layer-btn px-3 py-2 rounded-xl border border-transparent text-[11px] font-medium text-zinc-300 text-left">Satellite</button>
+                                <button type="button" data-gz-layer="street" class="sc-layer-btn px-3 py-2 rounded-xl border border-transparent text-[11px] font-medium text-zinc-300 text-left">Street</button>
+                                <button type="button" data-gz-layer="terrain" class="sc-layer-btn px-3 py-2 rounded-xl border border-transparent text-[11px] font-medium text-zinc-300 text-left">Terrain</button>
+                            </div>
+
+                            <!-- Floating Country Detection HUD -->
+                            <div class="absolute left-28 top-5 z-20 w-[330px] rounded-2xl bg-[#0e1116]/88 backdrop-blur-md border border-white/12 p-4 shadow-2xl">
+                                <div class="flex items-center justify-between gap-3 mb-3">
+                                    <div class="flex items-center gap-2.5 min-w-0">
+                                        <span id="gz-flag" class="px-2 py-1 rounded-lg bg-[#c6ff34]/15 border border-[#c6ff34]/40 text-[#c6ff34] font-mono-code text-[11px] font-semibold shrink-0">NG</span>
+                                        <div class="min-w-0">
+                                            <h3 id="gz-country" class="text-[15px] font-semibold text-white leading-tight whitespace-nowrap">Nigeria</h3>
+                                            <p id="gz-capital" class="text-[11px] text-zinc-400 whitespace-nowrap">Abuja</p>
+                                        </div>
+                                    </div>
+                                    <span id="gz-latency" class="font-mono-code text-[10px] text-[#c6ff34] whitespace-nowrap shrink-0">Geoapify &middot; 31 ms</span>
+                                </div>
+                                <div class="grid grid-cols-2 gap-3 text-[11px] border-t border-white/10 pt-3">
+                                    <div>
+                                        <p class="text-zinc-500 text-[10px]">Coordinates</p>
+                                        <p id="gz-coords" class="font-mono-code text-[10.5px] text-zinc-200 mt-0.5 whitespace-nowrap">9.0765° N, 7.3986° E</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-zinc-500 text-[10px]">Timezone &middot; Currency</p>
+                                        <p class="text-zinc-200 mt-0.5 whitespace-nowrap"><span id="gz-tz">WAT (UTC+1)</span> &middot; <span id="gz-currency">NGN (₦)</span></p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Interactive Map Pins -->
+                            <button type="button" data-gz-pin="us" class="sc-pin absolute left-[205px] top-[204px] -translate-x-1/2 -translate-y-1/2 z-20 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#0b0d10]/85 border border-white/15 text-[11px] text-zinc-200">
+                                <span data-gz-ring class="w-2.5 h-2.5 rounded-full border border-[#7940d5] animate-radar absolute left-2.5"></span>
+                                <span data-gz-dot class="w-2 h-2 rounded-full bg-[#7940d5]"></span>
+                                <span>New York</span>
+                            </button>
+
+                            <button type="button" data-gz-pin="uk" class="sc-pin absolute left-[475px] top-[145px] -translate-x-1/2 -translate-y-1/2 z-20 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#0b0d10]/85 border border-white/15 text-[11px] text-zinc-200">
+                                <span data-gz-ring class="w-2.5 h-2.5 rounded-full border border-[#7940d5] animate-radar absolute left-2.5"></span>
+                                <span data-gz-dot class="w-2 h-2 rounded-full bg-[#7940d5]"></span>
+                                <span>London</span>
+                            </button>
+
+                            <button type="button" data-gz-pin="ng" class="sc-pin is-active absolute left-[500px] top-[278px] -translate-x-1/2 -translate-y-1/2 z-20 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#0b0d10]/90 border border-[#c6ff34]/50 text-[11px] font-medium text-white">
+                                <span data-gz-ring class="w-2.5 h-2.5 rounded-full border border-[#c6ff34] animate-radar absolute left-2.5"></span>
+                                <span data-gz-dot class="w-2 h-2 rounded-full bg-[#c6ff34]"></span>
+                                <span>Nigeria</span>
+                            </button>
+
+                            <button type="button" data-gz-pin="jp" class="sc-pin absolute left-[795px] top-[188px] -translate-x-1/2 -translate-y-1/2 z-20 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#0b0d10]/85 border border-white/15 text-[11px] text-zinc-200">
+                                <span data-gz-ring class="w-2.5 h-2.5 rounded-full border border-[#7940d5] animate-radar absolute left-2.5"></span>
+                                <span data-gz-dot class="w-2 h-2 rounded-full bg-[#7940d5]"></span>
+                                <span>Tokyo</span>
+                            </button>
+
+                            <div class="absolute bottom-4 left-5 text-[11px] font-mono-code text-zinc-500">
+                                Leaflet.js &bull; Interactive Country GeoJSON Layer
+                            </div>
+
+                            <!-- Ghost Demo Cursor -->
+                            <div class="demo-cursor" style="transform: translate3d(500px, 278px, 0);">
+                                <span class="demo-cursor-ring"></span>
+                                <svg width="20" height="24" viewBox="0 0 20 24" fill="none" aria-hidden="true">
+                                    <path d="M2 2L17 11.5L10.2 13.4L6.8 20.5L2 2Z" fill="#0b0d10" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mt-6 text-[19px] sm:text-[21px] lg:text-[23px] font-normal leading-[1.5] tracking-[-0.23px] text-ink max-w-[860px]">
+                        Built <a href="https://jobson-okosun.github.io/gazetteer/" target="_blank" rel="noopener noreferrer" class="editorial-link">Gazetteer</a>, a dynamic interactive world map that automatically detects and highlights the user's country with switchable map themes.
+                    </p>
+                    <div class="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[14px] lg:text-[16px] leading-[1.5] text-ink-60">
+                        <span>Geospatial Web App &middot; Angular &middot; TypeScript &middot; Leaflet &middot; Geoapify</span>
+                        <span>&middot;</span>
+                        <a href="https://jobson-okosun.github.io/gazetteer/" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-ink-70 transition-colors">
+                            Live preview &nearr;
+                        </a>
+                        <span>&middot;</span>
+                        <a href="https://github.com/jobson-okosun/gazetteer" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-ink-70 transition-colors">
+                            Source code &nearr;
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 4: InkMind API (Live Interactive REST & Agenda.js Pipeline Stage) -->
+                <article class="px-5 sm:px-8 lg:px-12 py-10 lg:py-12 hairline-b">
+                    <div class="showcase-viewport">
+                        <div class="showcase-hud">
+                            <span class="showcase-live-badge"><span class="showcase-live-dot"></span>LIVE</span>
+                            <button
+                                type="button"
+                                data-expand-showcase
+                                data-caption="InkMind API — Backend service for note-taking, auth, and background jobs."
+                                class="showcase-expand-btn"
+                                aria-label="Expand InkMind API live preview"
+                                title="Expand live preview"
+                            >
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="showcase-stage bg-[#0b0d10] p-6 flex flex-col gap-4" data-showcase="inkmind">
+                            <!-- Header -->
+                            <div class="flex items-center justify-between border-b border-white/10 pb-3.5 pr-24">
+                                <div class="flex items-center gap-2.5">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-[#7940d5]"></span>
+                                    <span class="text-[14px] font-semibold text-white">InkMind Core API</span>
+                                    <span class="px-2 py-0.5 rounded bg-white/[0.06] font-mono-code text-[10px] text-zinc-400">v2.1 &middot; Express + MongoDB</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span id="im-status" class="px-2 py-0.5 rounded-md border font-mono-code text-[11px] font-medium text-[#c6ff34] bg-[#c6ff34]/10 border-[#c6ff34]/30">200 OK</span>
+                                    <span id="im-latency" class="font-mono-code text-[11px] text-zinc-400">18 ms</span>
+                                </div>
+                            </div>
+
+                            <!-- Split: Endpoints + Architecture + JSON -->
+                            <div class="flex-1 grid grid-cols-12 gap-4 min-h-0">
+                                <!-- Endpoint Selector -->
+                                <div class="col-span-4 flex flex-col gap-2">
+                                    <p class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Endpoints</p>
+                                    <button type="button" data-im-endpoint="login" class="sc-endpoint is-active text-left p-2.5 rounded-xl border border-white/10 bg-white/[0.03] flex items-center gap-2.5">
+                                        <span class="px-1.5 py-0.5 rounded bg-emerald-400/15 text-emerald-300 font-mono-code text-[10px] font-semibold">POST</span>
+                                        <span class="font-mono-code text-[11px] text-zinc-200 truncate">/api/auth/login</span>
+                                    </button>
+                                    <button type="button" data-im-endpoint="create" class="sc-endpoint text-left p-2.5 rounded-xl border border-white/10 bg-white/[0.03] flex items-center gap-2.5">
+                                        <span class="px-1.5 py-0.5 rounded bg-emerald-400/15 text-emerald-300 font-mono-code text-[10px] font-semibold">POST</span>
+                                        <span class="font-mono-code text-[11px] text-zinc-200 truncate">/api/notes</span>
+                                    </button>
+                                    <button type="button" data-im-endpoint="get" class="sc-endpoint text-left p-2.5 rounded-xl border border-white/10 bg-white/[0.03] flex items-center gap-2.5">
+                                        <span class="px-1.5 py-0.5 rounded bg-cyan-400/15 text-cyan-300 font-mono-code text-[10px] font-semibold">GET</span>
+                                        <span class="font-mono-code text-[11px] text-zinc-200 truncate">/api/notes/:id</span>
+                                    </button>
+                                    <button type="button" data-im-endpoint="remind" class="sc-endpoint text-left p-2.5 rounded-xl border border-white/10 bg-white/[0.03] flex items-center gap-2.5">
+                                        <span class="px-1.5 py-0.5 rounded bg-[#7940d5]/30 text-[#c9b0f1] font-mono-code text-[10px] font-semibold">JOB</span>
+                                        <span class="font-mono-code text-[11px] text-zinc-200 truncate">/api/jobs/remind</span>
+                                    </button>
+
+                                    <div class="mt-auto p-3 rounded-xl bg-white/[0.03] border border-white/10">
+                                        <p class="text-[10px] uppercase tracking-wider text-zinc-500 mb-1">Worker Telemetry</p>
+                                        <p id="im-worker-log" class="font-mono-code text-[11px] text-[#c6ff34] leading-snug">[Agenda] idle &middot; awaiting scheduled reminders</p>
+                                    </div>
+                                </div>
+
+                                <!-- Right: Live Pipeline + JSON Output -->
+                                <div class="col-span-8 flex flex-col gap-3 min-h-0">
+                                    <!-- SVG Request Pipeline -->
+                                    <div class="rounded-2xl bg-[#0e1116] border border-white/10 p-4 relative">
+                                        <p class="text-[10px] uppercase tracking-wider text-zinc-500 mb-3">Request Flow</p>
+                                        <div class="grid grid-cols-4 gap-3 relative z-10">
+                                            <div data-im-node="client" class="rounded-xl border border-white/10 p-2.5 text-center transition-colors">
+                                                <p class="text-[11px] font-semibold text-white">Client</p>
+                                                <p class="font-mono-code text-[10px] text-zinc-400">HTTPS JSON</p>
+                                            </div>
+                                            <div data-im-node="jwt" class="rounded-xl border border-white/10 p-2.5 text-center transition-colors">
+                                                <p class="text-[11px] font-semibold text-white">JWT Guard</p>
+                                                <p class="font-mono-code text-[10px] text-zinc-400">Bearer Auth</p>
+                                            </div>
+                                            <div data-im-node="express" class="rounded-xl border border-white/10 p-2.5 text-center transition-colors">
+                                                <p class="text-[11px] font-semibold text-white">Express Router</p>
+                                                <p class="font-mono-code text-[10px] text-zinc-400">Controllers</p>
+                                            </div>
+                                            <div class="flex flex-col gap-1.5">
+                                                <div data-im-node="mongo" class="rounded-lg border border-white/10 px-2 py-1 text-center transition-colors">
+                                                    <p class="text-[10px] font-semibold text-white">MongoDB</p>
+                                                </div>
+                                                <div data-im-node="agenda" class="rounded-lg border border-white/10 px-2 py-1 text-center transition-colors">
+                                                    <p class="text-[10px] font-semibold text-white">Agenda.js</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <svg class="w-full h-5 mt-1" viewBox="0 0 560 20" fill="none" aria-hidden="true">
+                                            <line x1="40" y1="10" x2="520" y2="10" stroke="#7940d5" stroke-opacity="0.55" stroke-width="2" class="animate-flow-dash"/>
+                                        </svg>
+                                    </div>
+
+                                    <!-- Live JSON Response -->
+                                    <div class="flex-1 rounded-2xl bg-[#0e1116] border border-white/10 p-4 flex flex-col min-h-0">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-[10px] uppercase tracking-wider text-zinc-500">Response Payload</span>
+                                            <span class="font-mono-code text-[10px] text-zinc-500">application/json</span>
+                                        </div>
+                                        <pre id="im-json" class="font-mono-code text-[12px] leading-[1.6] text-zinc-200 overflow-hidden m-0"></pre>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Ghost Demo Cursor -->
+                            <div class="demo-cursor" style="transform: translate3d(160px, 130px, 0);">
+                                <span class="demo-cursor-ring"></span>
+                                <svg width="20" height="24" viewBox="0 0 20 24" fill="none" aria-hidden="true">
+                                    <path d="M2 2L17 11.5L10.2 13.4L6.8 20.5L2 2Z" fill="#0b0d10" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mt-6 text-[19px] sm:text-[21px] lg:text-[23px] font-normal leading-[1.5] tracking-[-0.23px] text-ink max-w-[860px]">
+                        Architected <a href="https://github.com/jobson-okosun/InkMind-API" target="_blank" rel="noopener noreferrer" class="editorial-link">InkMind API</a>, a resilient backend core for a modern note-taking application handling authentication, note management, and scheduled jobs.
+                    </p>
+                    <div class="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[14px] lg:text-[16px] leading-[1.5] text-ink-60">
+                        <span>Backend API &middot; Node.js &middot; Express.js &middot; MongoDB &middot; Agenda.js</span>
+                        <span>&middot;</span>
+                        <a href="https://github.com/jobson-okosun/InkMind-API" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-ink-70 transition-colors">
+                            Source &amp; docs &nearr;
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 5: Autocheck API (Live Interactive VIN Valuation & Underwriting Stage) -->
+                <article class="px-5 sm:px-8 lg:px-12 py-10 lg:py-12 hairline-b">
+                    <div class="showcase-viewport">
+                        <div class="showcase-hud">
+                            <span class="showcase-live-badge"><span class="showcase-live-dot"></span>LIVE</span>
+                            <button
+                                type="button"
+                                data-expand-showcase
+                                data-caption="Autocheck API — NestJS service for vehicle valuation and VIN loan workflows."
+                                class="showcase-expand-btn"
+                                aria-label="Expand Autocheck API live preview"
+                                title="Expand live preview"
+                            >
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="showcase-stage bg-[#0b0d10] p-6 flex flex-col gap-4" data-showcase="autocheck">
+                            <!-- Top VIN Switcher Bar -->
+                            <div class="flex items-center justify-between border-b border-white/10 pb-3.5 pr-24">
+                                <div class="flex items-center gap-2">
+                                    <span class="text-[13px] font-semibold text-white mr-2">VIN Lookup</span>
+                                    <button type="button" data-ac-vin="toyota" class="sc-vin-pill is-active px-2.5 py-1 rounded-lg border border-white/10 font-mono-code text-[11px]">5TDZZ3DC8LS042918</button>
+                                    <button type="button" data-ac-vin="benz" class="sc-vin-pill px-2.5 py-1 rounded-lg border border-white/10 bg-white/[0.03] text-zinc-300 font-mono-code text-[11px]">4JGFB4KB9NA618204</button>
+                                    <button type="button" data-ac-vin="honda" class="sc-vin-pill px-2.5 py-1 rounded-lg border border-white/10 bg-white/[0.03] text-zinc-300 font-mono-code text-[11px]">1HGCV1F30LA094712</button>
+                                </div>
+                                <span class="px-2.5 py-1 rounded-lg bg-emerald-400/10 border border-emerald-400/25 font-mono-code text-[11px] text-emerald-300">
+                                    Jest &middot; 48/48 passing
+                                </span>
+                            </div>
+
+                            <!-- Valuation & Underwriting Cards -->
+                            <div class="grid grid-cols-12 gap-4 flex-1 min-h-0">
+                                <div class="col-span-7 flex flex-col gap-4">
+                                    <div class="rounded-2xl bg-[#0f1318] border border-white/10 p-5 flex flex-col justify-between flex-1">
+                                        <div class="flex items-start justify-between gap-4">
+                                            <div>
+                                                <p id="ac-vin-code" class="font-mono-code text-[11px] text-zinc-400 mb-1">5TDZZ3DC8LS042918</p>
+                                                <h3 id="ac-vehicle" class="text-[19px] font-semibold text-white">2021 Toyota Sienna XLE &middot; AWD</h3>
+                                            </div>
+                                            <span id="ac-loan-status" class="px-2.5 py-1 rounded-lg bg-[#c6ff34]/15 border border-[#c6ff34]/40 text-[#c6ff34] font-mono-code text-[11px] font-semibold">
+                                                PRE-APPROVED
+                                            </span>
+                                        </div>
+
+                                        <div class="grid grid-cols-2 gap-4 my-4">
+                                            <div class="rounded-xl bg-white/[0.03] border border-white/[0.08] p-3.5">
+                                                <p class="text-[11px] text-zinc-400 mb-1">Estimated Valuation</p>
+                                                <p id="ac-valuation" class="text-[28px] font-semibold text-[#c6ff34] tracking-tight">$34,850</p>
+                                            </div>
+                                            <div class="rounded-xl bg-white/[0.03] border border-white/[0.08] p-3.5 flex flex-col justify-between">
+                                                <div class="flex items-center justify-between text-[11px]">
+                                                    <span class="text-zinc-400">Condition Score</span>
+                                                    <span id="ac-score" class="font-mono-code text-white font-semibold">94 / 100</span>
+                                                </div>
+                                                <div class="h-2 rounded-full bg-white/10 overflow-hidden mt-3">
+                                                    <div id="ac-score-bar" class="h-full bg-[#7940d5] rounded-full transition-all duration-500" style="width: 94%;"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[12px]">
+                                            <span class="text-zinc-400">Loan Terms</span>
+                                            <span id="ac-offer" class="font-mono-code text-zinc-200">Max Loan $27,880 &middot; 14.5% APR &middot; 48 mos</span>
+                                        </div>
+                                    </div>
+
+                                    <!-- NestJS Pipeline Strip -->
+                                    <div class="rounded-2xl bg-[#0f1318] border border-white/10 px-4 py-3 flex items-center justify-between text-[11px]">
+                                        <span class="px-2.5 py-1 rounded-lg bg-[#7940d5]/20 border border-[#7940d5]/40 text-[#c9b0f1] font-medium">Nest.js Gateway</span>
+                                        <svg class="w-8 h-3" viewBox="0 0 32 12"><line x1="0" y1="6" x2="32" y2="6" stroke="#c6ff34" stroke-width="1.5" class="animate-flow-dash"/></svg>
+                                        <span class="px-2.5 py-1 rounded-lg bg-white/[0.05] border border-white/10 text-zinc-200 font-medium">VIN Decoder</span>
+                                        <svg class="w-8 h-3" viewBox="0 0 32 12"><line x1="0" y1="6" x2="32" y2="6" stroke="#c6ff34" stroke-width="1.5" class="animate-flow-dash"/></svg>
+                                        <span class="px-2.5 py-1 rounded-lg bg-white/[0.05] border border-white/10 text-zinc-200 font-medium">TypeORM</span>
+                                        <svg class="w-8 h-3" viewBox="0 0 32 12"><line x1="0" y1="6" x2="32" y2="6" stroke="#c6ff34" stroke-width="1.5" class="animate-flow-dash"/></svg>
+                                        <span class="px-2.5 py-1 rounded-lg bg-[#c6ff34]/15 border border-[#c6ff34]/35 text-[#c6ff34] font-medium">Underwriter</span>
+                                    </div>
+                                </div>
+
+                                <!-- Right: Live JSON Output -->
+                                <div class="col-span-5 rounded-2xl bg-[#0f1318] border border-white/10 p-4 flex flex-col">
+                                    <div class="flex items-center justify-between border-b border-white/10 pb-2.5 mb-3">
+                                        <span class="font-mono-code text-[11px] text-zinc-300">GET /v1/vehicles/valuate</span>
+                                        <span class="font-mono-code text-[10px] text-[#c6ff34]">200 OK</span>
+                                    </div>
+                                    <pre id="ac-json" class="font-mono-code text-[12px] leading-[1.7] text-zinc-200 overflow-hidden m-0 flex-1"></pre>
+                                    <div class="pt-3 border-t border-white/10 flex items-center justify-between font-mono-code text-[10px] text-zinc-500">
+                                        <span>Swagger / OpenAPI 3.0</span>
+                                        <span>TypeScript &bull; NestJS</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Ghost Demo Cursor -->
+                            <div class="demo-cursor" style="transform: translate3d(180px, 32px, 0);">
+                                <span class="demo-cursor-ring"></span>
+                                <svg width="20" height="24" viewBox="0 0 20 24" fill="none" aria-hidden="true">
+                                    <path d="M2 2L17 11.5L10.2 13.4L6.8 20.5L2 2Z" fill="#0b0d10" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="mt-6 text-[19px] sm:text-[21px] lg:text-[23px] font-normal leading-[1.5] tracking-[-0.23px] text-ink max-w-[860px]">
+                        Designed <a href="https://github.com/jobson-okosun/Autocheck-API" target="_blank" rel="noopener noreferrer" class="editorial-link">Autocheck API</a>, a backend service streamlining vehicle valuation and loan application workflows via external VIN lookup integrations.
+                    </p>
+                    <div class="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[14px] lg:text-[16px] leading-[1.5] text-ink-60">
+                        <span>Fintech &amp; Auto API &middot; Nest.js &middot; TypeORM &middot; TypeScript &middot; Jest</span>
+                        <span>&middot;</span>
+                        <a href="https://github.com/jobson-okosun/Autocheck-API" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-ink-70 transition-colors">
+                            Source &amp; docs &nearr;
+                        </a>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Hatch Divider -->
+            <div class="hatch-divider" aria-hidden="true"></div>
+
+            <!-- Section 2: Experience -->
+            <section id="experience" aria-label="Professional experience">
+                <div class="px-5 sm:px-8 lg:px-12 py-6 hairline-b">
+                    <h2 class="text-[21px] lg:text-[23px] font-semibold tracking-[-0.23px] leading-[1.5] text-ink">
+                        Experience
+                    </h2>
+                </div>
+                <div class="divide-y divide-[var(--border-hairline)] hairline-b">
+                    <!-- Role 1 -->
+                    <div class="px-5 sm:px-8 lg:px-12 py-8 flex flex-col md:flex-row gap-3 md:gap-10">
+                        <div class="md:w-48 lg:w-52 shrink-0 text-[13px] leading-[1.6] text-ink-60">
+                            <p>06/2025 &ndash; <span class="text-highlight font-medium">Present</span></p>
+                            <p>Abuja, Nigeria</p>
+                        </div>
+                        <div class="flex-1 max-w-[720px]">
+                            <h3 class="text-[17px] font-semibold leading-[1.45] text-ink">Software Engineer (Frontend)</h3>
+                            <p class="text-[14px] text-ink-60 mb-3">Multilent Software and IT Solutions</p>
+                            <ul class="text-[15px] leading-[1.65] text-ink-70 space-y-1.5 list-disc pl-4">
+                                <li>Developed new web, desktop, and hybrid apps from UI/UX specifications.</li>
+                                <li>Maintained and enhanced existing production systems for stability and scalability.</li>
+                                <li>Conducted unit, integration, and regression testing across releases.</li>
+                                <li>Acted as team lead on selected projects, coordinating reviews and mentoring junior engineers.</li>
+                                <li>Monitored on-site software usage, providing expert support and issue resolution.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Role 2 -->
+                    <div class="px-5 sm:px-8 lg:px-12 py-8 flex flex-col md:flex-row gap-3 md:gap-10">
+                        <div class="md:w-48 lg:w-52 shrink-0 text-[13px] leading-[1.6] text-ink-60">
+                            <p>08/2022 &ndash; 05/2025</p>
+                            <p>Lagos, Nigeria</p>
+                        </div>
+                        <div class="flex-1 max-w-[720px]">
+                            <h3 class="text-[17px] font-semibold leading-[1.45] text-ink">Software Engineer</h3>
+                            <p class="text-[14px] text-ink-60 mb-3">Mira Technologies</p>
+                            <ul class="text-[15px] leading-[1.65] text-ink-70 space-y-1.5 list-disc pl-4">
+                                <li>Translated UI/UX designs into responsive, production front-end code.</li>
+                                <li>Supported third-party API integrations for Fintech software.</li>
+                                <li>Built scalable APIs, backend services, and unit test suites.</li>
+                                <li>Assisted in CI/CD pipelines to streamline automated deployments.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Role 3 -->
+                    <div class="px-5 sm:px-8 lg:px-12 py-8 flex flex-col md:flex-row gap-3 md:gap-10">
+                        <div class="md:w-48 lg:w-52 shrink-0 text-[13px] leading-[1.6] text-ink-60">
+                            <p>05/2021 &ndash; 05/2022</p>
+                            <p>Abeokuta, Nigeria</p>
+                        </div>
+                        <div class="flex-1 max-w-[720px]">
+                            <h3 class="text-[17px] font-semibold leading-[1.45] text-ink">NYSC (BIT)</h3>
+                            <p class="text-[14px] text-ink-60 mb-3">Bureau of Information</p>
+                            <ul class="text-[15px] leading-[1.65] text-ink-70 space-y-1.5 list-disc pl-4">
+                                <li>Improved and maintained database systems for managing office records.</li>
+                                <li>Provided IT support and technical training for staff.</li>
+                                <li>Volunteered as a STEM program tutor.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Role 4 -->
+                    <div class="px-5 sm:px-8 lg:px-12 py-8 flex flex-col md:flex-row gap-3 md:gap-10">
+                        <div class="md:w-48 lg:w-52 shrink-0 text-[13px] leading-[1.6] text-ink-60">
+                            <p>04/2020 &ndash; 05/2021</p>
+                            <p>Abuja, Nigeria</p>
+                        </div>
+                        <div class="flex-1 max-w-[720px]">
+                            <h3 class="text-[17px] font-semibold leading-[1.45] text-ink">Software Engineer</h3>
+                            <p class="text-[14px] text-ink-60 mb-3">Rymkys Enterprise</p>
+                            <ul class="text-[15px] leading-[1.65] text-ink-70 space-y-1.5 list-disc pl-4">
+                                <li>Optimized REST APIs, achieving a <span class="text-highlight font-medium">15% reduction in response time</span>.</li>
+                                <li>Developed and maintained server-side logic and automated tests.</li>
+                                <li>Researched and implemented new client-side features.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Role 5 -->
+                    <div class="px-5 sm:px-8 lg:px-12 py-8 flex flex-col md:flex-row gap-3 md:gap-10">
+                        <div class="md:w-48 lg:w-52 shrink-0 text-[13px] leading-[1.6] text-ink-60">
+                            <p>11/2019 &ndash; 04/2020</p>
+                            <p>Edo, Nigeria</p>
+                        </div>
+                        <div class="flex-1 max-w-[720px]">
+                            <h3 class="text-[17px] font-semibold leading-[1.45] text-ink">Software Engineer</h3>
+                            <p class="text-[14px] text-ink-60 mb-3">Harvadcom Consult</p>
+                            <ul class="text-[15px] leading-[1.65] text-ink-70 space-y-1.5 list-disc pl-4">
+                                <li>Integrated MVC architecture into an enterprise information management system.</li>
+                                <li>Deployed applications to cloud platforms and monitored runtime performance.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Hatch Divider -->
+            <div class="hatch-divider" aria-hidden="true"></div>
+
+            <!-- Section 3: Technical Stack -->
+            <section id="skills" aria-label="Technical stack">
+                <div class="px-5 sm:px-8 lg:px-12 py-6 hairline-b">
+                    <h2 class="text-[21px] lg:text-[23px] font-semibold tracking-[-0.23px] leading-[1.5] text-ink">
+                        Technical stack
+                    </h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 hairline-b">
+                    <!-- Frontend -->
+                    <div class="px-5 sm:px-8 lg:px-12 py-8 hairline-b md:border-r md:border-[var(--border-hairline)] flex flex-col gap-4">
+                        <div>
+                            <h3 class="text-[16px] font-semibold text-ink mb-1">Frontend</h3>
+                            <p class="text-[14px] leading-[1.6] text-ink-60">Responsive, accessible interfaces built with modern component frameworks.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">React</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">Angular</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">TypeScript</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">JavaScript</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">HTML / CSS</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">Tailwind CSS</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend & Databases -->
+                    <div class="px-5 sm:px-8 lg:px-12 py-8 hairline-b flex flex-col gap-4">
+                        <div>
+                            <h3 class="text-[16px] font-semibold text-ink mb-1">Backend &amp; Databases</h3>
+                            <p class="text-[14px] leading-[1.6] text-ink-60">Concurrent APIs, integrations, relational stores, and caching layers.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">Node.js</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">Nest.js</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">Express.js</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">Python</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">FastAPI</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">PHP</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">MySQL</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">MongoDB</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">Redis</span>
+                        </div>
+                    </div>
+
+                    <!-- DevOps & Tooling -->
+                    <div class="px-5 sm:px-8 lg:px-12 py-8 hairline-b md:border-b-0 md:border-r md:border-[var(--border-hairline)] flex flex-col gap-4">
+                        <div>
+                            <h3 class="text-[16px] font-semibold text-ink mb-1">DevOps, Desktop &amp; Testing</h3>
+                            <p class="text-[14px] leading-[1.6] text-ink-60">Cloud deployments, automated CI/CD, desktop shells, and test suites.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">AWS</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">Docker</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">Git</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">Jest</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">Cypress</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">Electron</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">Tauri</span>
+                        </div>
+                    </div>
+
+                    <!-- AI & Machine Learning -->
+                    <div class="px-5 sm:px-8 lg:px-12 py-8 flex flex-col gap-4">
+                        <div>
+                            <h3 class="text-[16px] font-semibold text-ink mb-1">AI &amp; Machine Learning</h3>
+                            <p class="text-[14px] leading-[1.6] text-ink-60">LLM integrations, prompt engineering, and applied ML tooling.</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mt-auto">
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">OpenAI API</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">LangChain</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">TensorFlow</span>
+                            <span class="rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-3 py-1.5 text-[13px] font-medium text-ink">PyTorch</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Education & Certificates -->
+            <section id="education" aria-label="Education and certificates">
+                <div class="px-5 sm:px-8 lg:px-12 py-6 hairline-b">
+                    <h2 class="text-[21px] lg:text-[23px] font-semibold tracking-[-0.23px] leading-[1.5] text-ink">
+                        Education &amp; certificates
+                    </h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 hairline-b divide-y md:divide-y-0 md:divide-x divide-[var(--border-hairline)]">
+                    <div class="px-5 sm:px-8 py-8">
+                        <p class="text-[12px] font-medium uppercase tracking-wider text-ink-60 mb-2">11/2015 &ndash; 11/2019</p>
+                        <h3 class="text-[16px] font-semibold text-ink mb-1">B.Sc Computer Science</h3>
+                        <p class="text-[14px] font-medium text-primary mb-2">Ambrose Alli University</p>
+                        <p class="text-[14px] leading-[1.6] text-ink-60">Undergraduate foundation in algorithms, software systems, and database engineering.</p>
+                    </div>
+                    <div class="px-5 sm:px-8 py-8">
+                        <p class="text-[12px] font-medium uppercase tracking-wider text-ink-60 mb-2">05/2018 &ndash; 11/2018</p>
+                        <h3 class="text-[16px] font-semibold text-ink mb-1">Software Design</h3>
+                        <p class="text-[14px] font-medium text-primary mb-2">Harvadcom Consult</p>
+                        <p class="text-[14px] leading-[1.6] text-ink-60">Professional certificate in software development and practical systems design.</p>
+                    </div>
+                    <div class="px-5 sm:px-8 py-8">
+                        <p class="text-[12px] font-medium uppercase tracking-wider text-ink-60 mb-2">Volunteering</p>
+                        <h3 class="text-[16px] font-semibold text-ink mb-1">Certificate of Appreciation</h3>
+                        <p class="text-[14px] font-medium text-primary mb-2">Bureau of Information</p>
+                        <p class="text-[14px] leading-[1.6] text-ink-60">Awarded in recognition of volunteer work as a STEM program tutor.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Hatch Divider -->
+            <div class="hatch-divider" aria-hidden="true"></div>
+
+            <!-- Section 5: Contact -->
+            <section id="contact" aria-label="Contact">
+                <div class="px-5 sm:px-8 lg:px-12 py-6 hairline-b">
+                    <h2 class="text-[21px] lg:text-[23px] font-semibold tracking-[-0.23px] leading-[1.5] text-ink">
+                        Let's talk
+                    </h2>
+                </div>
+                <div class="px-5 sm:px-8 lg:px-12 py-10 lg:py-12 grid grid-cols-1 xl:grid-cols-12 gap-10 hairline-b">
+                    <div class="xl:col-span-5 flex flex-col justify-between gap-8">
+                        <p class="text-[15px] leading-[1.65] text-ink-70 max-w-md">
+                            Reach out to discuss a role, collaborate on a product, or talk through an engineering problem.
+                        </p>
+                        <dl class="divide-y divide-[var(--border-hairline)] border-t border-b border-[var(--border-hairline)]">
+                            <div class="py-4 flex items-center justify-between gap-4">
+                                <dt class="text-[13px] font-medium text-ink-60">Email</dt>
+                                <dd class="flex items-center gap-2 min-w-0">
+                                    <a href="mailto:jobsonokosun@gmail.com" class="text-[14px] font-medium text-ink hover:text-primary transition-colors truncate">
+                                        jobsonokosun@gmail.com
+                                    </a>
+                                    <button
+                                        type="button"
+                                        data-copy-email
+                                        class="h-7 w-7 rounded-lg tile-btn press flex items-center justify-center shrink-0"
+                                        aria-label="Copy email address"
+                                        title="Copy email"
+                                    >
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                        </svg>
+                                    </button>
+                                </dd>
+                            </div>
+                            <div class="py-4 flex items-center justify-between gap-4">
+                                <dt class="text-[13px] font-medium text-ink-60">Phone</dt>
+                                <dd>
+                                    <a href="tel:+2347053127291" class="text-[14px] font-medium text-ink hover:text-primary transition-colors">
+                                        +(234) 705 312 7291
+                                    </a>
+                                </dd>
+                            </div>
+                            <div class="py-4 flex items-center justify-between gap-4">
+                                <dt class="text-[13px] font-medium text-ink-60">Location</dt>
+                                <dd class="text-[14px] font-medium text-ink">Abuja, Nigeria</dd>
+                            </div>
+                        </dl>
+                    </div>
+
+                    <div class="xl:col-span-7">
+                        <div class="rounded-2xl border border-[var(--border-hairline)] bg-[var(--surface-card)] p-6 sm:p-8">
+                            <form id="contact-form" class="space-y-5">
+                                <div>
+                                    <label for="name" class="block text-[13px] font-medium text-ink-60 mb-1.5">Your Name</label>
+                                    <input
+                                        type="text"
+                                        id="name"
+                                        name="name"
+                                        autocomplete="name"
+                                        placeholder="Jane Doe"
+                                        required
+                                        class="w-full rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-4 py-3 text-[15px] text-ink placeholder:text-ink-40 focus:outline-none focus:border-primary transition-colors"
+                                    >
+                                </div>
+                                <div>
+                                    <label for="email_" class="block text-[13px] font-medium text-ink-60 mb-1.5">Your Email</label>
+                                    <input
+                                        type="email"
+                                        id="email_"
+                                        name="email_"
+                                        autocomplete="email"
+                                        placeholder="jane@company.com"
+                                        required
+                                        class="w-full rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-4 py-3 text-[15px] text-ink placeholder:text-ink-40 focus:outline-none focus:border-primary transition-colors"
+                                    >
+                                </div>
+                                <div>
+                                    <label for="message" class="block text-[13px] font-medium text-ink-60 mb-1.5">Message</label>
+                                    <textarea
+                                        id="message"
+                                        name="message"
+                                        rows="4"
+                                        placeholder="Tell me about your project or role..."
+                                        required
+                                        class="w-full rounded-xl bg-[var(--surface-tile)] border border-[var(--border-hairline)] px-4 py-3 text-[15px] text-ink placeholder:text-ink-40 focus:outline-none focus:border-primary transition-colors resize-none"
+                                    ></textarea>
+                                </div>
+                                <div class="g-recaptcha scale-90 origin-left" data-sitekey="6LdHB7ssAAAAACyrrumJSqjAH7NevL0qDr_X3Er6" data-theme="dark"></div>
+                                <button
+                                    type="submit"
+                                    id="contact-submit"
+                                    class="w-full h-11 rounded-xl bg-primary hover:bg-primary-hover text-white text-[14px] font-medium transition-colors press disabled:opacity-60 disabled:cursor-not-allowed"
+                                >
+                                    Send message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Minimal Footer -->
+            <footer class="px-5 sm:px-8 lg:px-12 py-6 flex flex-wrap items-center justify-between gap-2 text-[13px] text-ink-40">
+                <p>&copy; <span id="currentYear"></span> Job Okosun. All rights reserved.</p>
+                <p>Abuja, Nigeria</p>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Live Interactive Theater Lightbox -->
+    <div
+        id="lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Live project theater preview"
+        class="hidden fixed inset-0 z-50 flex flex-col items-center justify-center bg-black/85 backdrop-blur-md p-4 sm:p-8"
+    >
+        <button
+            type="button"
+            id="lightbox-close"
+            aria-label="Close live preview"
+            class="absolute top-4 right-4 sm:top-6 sm:right-6 h-10 w-10 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center press z-50"
+        >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12"></path>
+            </svg>
+        </button>
+        <div
+            id="lightbox-stage-host"
+            class="w-full max-w-[1160px] aspect-video relative rounded-2xl overflow-hidden border border-white/15 bg-[#0b0d10] shadow-2xl"
+        ></div>
+        <p id="lightbox-caption" class="mt-4 text-[14px] text-white/80 text-center max-w-2xl"></p>
+    </div>
+
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>
     <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="showcases.js"></script>
     <script src="index.js"></script>
 </body>
 </html>
