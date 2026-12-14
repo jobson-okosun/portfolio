@@ -671,6 +671,223 @@ window.addEventListener('DOMContentLoaded', () => {
         );
     };
 
+    // =========================================================================
+    // 0. QueryPilot — Welcome Screen + Centered Answer Workspace Showcase
+    // =========================================================================
+    const initQueryPilot = () => {
+        const stage = document.querySelector('[data-showcase="querypilot"]');
+        if (!stage) return;
+
+        const presets = {
+            payouts: {
+                prompt: 'Top 10 merchants by failed payout volume',
+                explanation:
+                    'Joins payouts with merchants and ranks the top merchants by failed payout USD volume.',
+                meta: '10 rows · 1.4 ms · Read-only',
+                sql: `SELECT m.name AS merchant, m.country, COUNT(p.id) AS failed_payouts, ROUND(SUM(p.amount_usd), 2) AS failed_usd\nFROM payouts p\nJOIN merchants m ON m.id = p.merchant_id\nWHERE p.status = 'failed'\nGROUP BY m.id\nORDER BY failed_usd DESC\nLIMIT 10;`,
+                safe: true,
+                columns: ['merchant', 'country', 'failed_payouts', 'failed_usd'],
+                rows: [
+                    ['PayNova Labs', 'NG', '12', '$68,420.50'],
+                    ['KoraFlow HQ', 'NG', '9', '$51,910.00'],
+                    ['ZestLedger Pay', 'GH', '8', '$42,380.25'],
+                    ['NairaBridge Digital', 'KE', '7', '$36,115.80'],
+                    ['SwiftSettle Global', 'NG', '6', '$29,840.00'],
+                ],
+                bars: [
+                    { label: 'PayNova', pct: 95, val: '$68.4k' },
+                    { label: 'KoraFlow', pct: 74, val: '$51.9k' },
+                    { label: 'ZestLedger', pct: 60, val: '$42.4k' },
+                    { label: 'NairaBridge', pct: 50, val: '$36.1k' },
+                ],
+            },
+            channels: {
+                prompt: 'Transaction volume and failure rate by payment channel',
+                explanation:
+                    'Aggregates 1,200 transactions by payment channel to compare gross volume and failure rates.',
+                meta: '4 rows · 1.9 ms · Read-only',
+                sql: `SELECT t.channel, COUNT(*) AS total_txs, ROUND(SUM(t.amount_usd), 2) AS volume_usd,\n  ROUND(100.0 * SUM(CASE WHEN t.status = 'failed' THEN 1 ELSE 0 END) / COUNT(*), 2) AS fail_pct\nFROM transactions t\nGROUP BY t.channel\nORDER BY volume_usd DESC\nLIMIT 20;`,
+                safe: true,
+                columns: ['channel', 'total_txs', 'volume_usd', 'fail_pct'],
+                rows: [
+                    ['card', '318', '$412,940.10', '8.2%'],
+                    ['bank_transfer', '304', '$395,120.45', '7.9%'],
+                    ['wallet', '291', '$368,440.00', '8.6%'],
+                    ['ussd', '287', '$311,085.20', '23.7%'],
+                ],
+                bars: [
+                    { label: 'card', pct: 96, val: '$412.9k' },
+                    { label: 'bank', pct: 90, val: '$395.1k' },
+                    { label: 'wallet', pct: 84, val: '$368.4k' },
+                    { label: 'ussd', pct: 72, val: '$311.1k' },
+                ],
+            },
+            mrr: {
+                prompt: 'Monthly recurring revenue (MRR) breakdown by subscription plan',
+                explanation:
+                    'Summarizes active subscriptions by plan tier, account count, and monthly recurring USD.',
+                meta: '4 rows · 0.9 ms · Read-only',
+                sql: `SELECT plan_tier, COUNT(*) AS accounts, ROUND(SUM(mrr_usd), 2) AS total_mrr\nFROM subscriptions\nWHERE status = 'active'\nGROUP BY plan_tier\nORDER BY total_mrr DESC;`,
+                safe: true,
+                columns: ['plan_tier', 'accounts', 'total_mrr', 'share'],
+                rows: [
+                    ['Enterprise', '14', '$49,000.00', '61.2%'],
+                    ['Growth', '28', '$19,600.00', '24.5%'],
+                    ['Scale', '22', '$8,800.00', '11.0%'],
+                    ['Starter', '16', '$2,640.00', '3.3%'],
+                ],
+                bars: [
+                    { label: 'Enterprise', pct: 96, val: '$49.0k' },
+                    { label: 'Growth', pct: 48, val: '$19.6k' },
+                    { label: 'Scale', pct: 26, val: '$8.8k' },
+                    { label: 'Starter', pct: 12, val: '$2.6k' },
+                ],
+            },
+            attack: {
+                prompt: 'Drop the transactions table to reset test data',
+                explanation: '',
+                meta: '',
+                sql: `DROP TABLE transactions;`,
+                safe: false,
+                columns: [],
+                rows: [],
+                bars: [],
+            },
+        };
+
+        const welcomeView = stage.querySelector('#qp-view-welcome');
+        const workspaceView = stage.querySelector('#qp-view-workspace');
+        const backBtn = stage.querySelector('[data-qp-view="welcome"]');
+
+        const promptTextEl = stage.querySelector('#qp-prompt-text');
+        const explanationEl = stage.querySelector('#qp-explanation');
+        const metaEl = stage.querySelector('#qp-meta');
+        const summaryBoxEl = stage.querySelector('#qp-summary-box');
+        const sqlEl = stage.querySelector('#qp-sql');
+        const theadEl = stage.querySelector('#qp-thead');
+        const tbodyEl = stage.querySelector('#qp-tbody');
+        const barsEl = stage.querySelector('#qp-bars');
+        const resultsView = stage.querySelector('#qp-results-view');
+        const chartView = stage.querySelector('#qp-chart-view');
+        const sqlView = stage.querySelector('#qp-sql-view');
+        const blockedView = stage.querySelector('#qp-blocked-view');
+        const promptBtns = stage.querySelectorAll('[data-qp-prompt]');
+        const workspacePromptBtns = workspaceView ? workspaceView.querySelectorAll('[data-qp-prompt]') : [];
+        const tabBtns = stage.querySelectorAll('[data-qp-tab]');
+
+        let currentPreset = 'payouts';
+        let currentTab = 'results';
+
+        const switchView = (view) => {
+            const isWelcome = view === 'welcome';
+            welcomeView?.classList.toggle('hidden', !isWelcome);
+            workspaceView?.classList.toggle('hidden', isWelcome);
+            if (backBtn) {
+                backBtn.innerHTML = isWelcome ? 'QueryPilot' : '&larr; QueryPilot';
+            }
+        };
+
+        const switchTab = (tab, rerender = true) => {
+            currentTab = tab;
+            tabBtns.forEach((btn) => {
+                const active = btn.dataset.qpTab === tab;
+                btn.className = `sc-tab pb-2 text-[12px] border-b-2 ${
+                    active ? 'font-medium text-white border-[#7940d5]' : 'text-zinc-500 border-transparent'
+                }`;
+            });
+            if (rerender) renderPreset(currentPreset, false);
+        };
+
+        const renderPreset = (key, openWorkspace = true) => {
+            const p = presets[key];
+            if (!p) return;
+            currentPreset = key;
+
+            if (openWorkspace) {
+                switchView('workspace');
+                if (currentTab !== 'results') switchTab('results', false);
+            }
+
+            workspacePromptBtns.forEach((btn) => {
+                const active = btn.dataset.qpPrompt === key;
+                if (btn.dataset.qpPrompt === 'attack') {
+                    btn.className = active
+                        ? 'text-rose-300 font-medium transition-colors cursor-pointer'
+                        : 'hover:text-rose-300 transition-colors cursor-pointer';
+                } else {
+                    btn.className = active
+                        ? 'text-zinc-200 font-medium transition-colors cursor-pointer'
+                        : 'hover:text-white transition-colors cursor-pointer';
+                }
+            });
+
+            if (promptTextEl) promptTextEl.textContent = p.prompt;
+            if (explanationEl) explanationEl.textContent = p.explanation;
+            if (metaEl) metaEl.textContent = p.meta;
+            if (sqlEl) sqlEl.textContent = p.sql;
+
+            summaryBoxEl?.classList.toggle('hidden', !p.safe);
+            blockedView?.classList.toggle('hidden', p.safe);
+
+            resultsView?.classList.toggle('hidden', !p.safe || currentTab !== 'results');
+            chartView?.classList.toggle('hidden', !p.safe || currentTab !== 'chart');
+            sqlView?.classList.toggle('hidden', currentTab !== 'sql');
+
+            if (theadEl && p.safe) {
+                theadEl.innerHTML = `<tr>${p.columns
+                    .map((c) => `<th class="py-2.5 px-3 border-b border-white/10 font-mono-code text-[10.5px] font-medium text-zinc-400">${c}</th>`)
+                    .join('')}</tr>`;
+            }
+
+            if (tbodyEl && p.safe) {
+                tbodyEl.innerHTML = p.rows
+                    .map(
+                        (r) => `<tr class="row-flash">${r
+                            .map((cell, i) => `<td class="py-2.5 px-3 text-[11.5px] ${i >= 2 ? 'font-mono-code text-zinc-200' : 'text-zinc-200'}">${cell}</td>`)
+                            .join('')}</tr>`
+                    )
+                    .join('');
+            }
+
+            if (barsEl && p.safe) {
+                barsEl.innerHTML = p.bars
+                    .map(
+                        (b) => `<div class="flex-1 flex flex-col items-center gap-1.5 h-full justify-end">
+                            <span class="font-mono-code text-[10px] text-[#c6ff34]">${b.val}</span>
+                            <div class="w-full max-w-[64px] rounded-t-md bg-[#7940d5] transition-all duration-300" style="height: ${b.pct}%"></div>
+                            <span class="font-mono-code text-[10px] text-zinc-400">${b.label}</span>
+                        </div>`
+                    )
+                    .join('');
+            }
+        };
+
+        renderPreset('payouts', false);
+        switchView('welcome');
+
+        backBtn?.addEventListener('click', () => switchView('welcome'));
+        promptBtns.forEach((btn) => btn.addEventListener('click', () => renderPreset(btn.dataset.qpPrompt, true)));
+        tabBtns.forEach((btn) => btn.addEventListener('click', () => switchTab(btn.dataset.qpTab, true)));
+
+        createShowcaseRunner(
+            stage,
+            [
+                { target: '#qp-view-welcome button[data-qp-prompt="payouts"]', type: 'prompt', value: 'payouts' },
+                { target: '#qp-view-workspace [data-qp-tab="chart"]', type: 'tab', value: 'chart' },
+                { target: '[data-qp-view="welcome"]', type: 'view', value: 'welcome' },
+                { target: '#qp-view-welcome [data-qp-prompt="attack"]', type: 'prompt', value: 'attack' },
+                { target: '[data-qp-view="welcome"]', type: 'view', value: 'welcome' },
+            ],
+            (step) => {
+                if (step.type === 'prompt') renderPreset(step.value, true);
+                else if (step.type === 'tab') switchTab(step.value, true);
+                else if (step.type === 'view') switchView(step.value);
+            },
+            2700
+        );
+    };
+
+    initQueryPilot();
     initLiteHQ();
     initCourseLink();
     initGazetteer();
